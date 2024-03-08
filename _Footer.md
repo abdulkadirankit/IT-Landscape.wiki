@@ -36,7 +36,8 @@ docker build
 Wordt gebruikt om Docker-images te bouwen. Bijvoorbeeld:
 docker build -t myapp .
 docker ps:
-Geeft een lijst weer van actieve Docker-containers. Bijvoorbeeld:
+Geeft een lijst weer van actieve Docker-containers.
+Bijvoorbeeld:
 docker ps
 docker images:
 Geeft een lijst weer van lokaal opgeslagen Docker-images. Bijvoorbeeld:
