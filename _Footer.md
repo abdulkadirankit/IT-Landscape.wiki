@@ -34,7 +34,7 @@
      Stack Overflow: U kunt vragen over Docker zoeken en stellen op online communityplatforms zoals Stack Overflow.
 
 **3. Basiscommando's:**
-> docker run: `docker run -it ubuntu:latest`
+> docker run: `docker run -it ubuntu`
 Wordt gebruikt om Docker-containers te starten. Bijvoorbeeld:
 `docker run ubuntu`
 > docker build
