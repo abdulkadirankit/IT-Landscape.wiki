@@ -1,5 +1,6 @@
-1. Inleiding tot Docker:
-> Docker is een containerisatieplatform dat wordt gebruikt om softwareapplicaties snel te implementeren, te verpakken en uit te voeren. Docker-containers bieden een lichtgewicht en draagbare omgeving die alle noodzakelijke afhankelijkheden bevat om applicaties onafhankelijk uit te voeren. Docker wordt veel gebruikt om consistentie in ontwikkel-, test- en productieomgevingen te garanderen.
+**1. Inleiding tot Docker:**
+
+ Docker is een containerisatieplatform dat wordt gebruikt om softwareapplicaties snel te implementeren, te verpakken en uit te voeren. Docker-containers bieden een lichtgewicht en draagbare omgeving die alle noodzakelijke afhankelijkheden bevat om applicaties onafhankelijk uit te voeren. Docker wordt veel gebruikt om consistentie in ontwikkel-, test- en productieomgevingen te garanderen.
 
 > Basisconcepten van Docker:
  Docker-containers zijn lichtgewicht en draagbare omgevingen die worden gebruikt om applicaties uit te voeren.
@@ -7,7 +8,7 @@
 * Dockerfile: Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. In het dockerbestand wordt stap voor stap uitgelegd hoe een image moet worden geconfigureerd.
 * Docker Hub: Docker Hub is een cloudgebaseerde service voor het opslaan, ontdekken en delen van Docker-images. Docker Hub biedt een grote collectie afbeeldingen en stelt gebruikers in staat hun eigen afbeeldingen te delen.
 
-2. Installatie-instructies:
+**2. Installatie-instructies:**
 
 > 
  *   Voor Windows:
@@ -32,7 +33,7 @@
   2. Docker-documentatie: de officiële documentatie van Docker omvat basisconcepten en geavanceerde gebruiksscenario's, te beginnen met de installatie.
      Stack Overflow: U kunt vragen over Docker zoeken en stellen op online communityplatforms zoals Stack Overflow.
 
-3. Basiscommando's:
+**3. Basiscommando's:**
 > docker run: `docker run -it ubuntu:latest`
 Wordt gebruikt om Docker-containers te starten. Bijvoorbeeld:
 `docker run ubuntu`
@@ -47,10 +48,10 @@ Bijvoorbeeld:
 Geeft een lijst weer van lokaal opgeslagen Docker-images. Bijvoorbeeld:
 `docker images`
 
-4. Dockerfile:
+**4. Dockerfile:**
 Een Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. Bijvoorbeeld, de volgende Dockerfile bouwt een image met een eenvoudige Flask-webserver.
 
-5. Docker Compose:
+**5. Docker Compose:**
 Docker Compose is een tool waarmee meerdere Docker-containers kunnen worden beheerd met behulp van een enkel configuratiebestand.
 
 
