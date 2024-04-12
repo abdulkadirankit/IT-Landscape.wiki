@@ -82,11 +82,11 @@ beheren van gebruikers, en het uitvoeren van cron-taken. Bijvoorbeeld ‘drush c
 de cache te clearen.
 
 # Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-1. Officiële documentatie
-2. Forums en Gemeenschappen
-3. Docker-documentatie
-4. Online tutorials en blogs
-5. Sociale media, Youtube en Discord-kanalen
+*  Officiële documentatie
+*  Forums en Gemeenschappen
+*  Docker-documentatie
+*  Online tutorials en blogs
+*  Sociale media, Youtube en Discord-kanalen
 
 8. Add content
 
