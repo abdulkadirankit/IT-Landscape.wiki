@@ -43,6 +43,53 @@ volgende uit > wsl.exe --set-version Ubuntu 2
 --name my-first-drupal9-app`
 
 ![Screenshot 2024-04-11 182553](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/b9f53de8-cc8f-4999-8c5a-51428925cb84)
+2. Installeren drupal codebase
+`lando composer create-project drupal/recommended-project:9.x tmp && cp -r tmp/..&& rm -rf tmp`
+
+![Screenshot 2024-04-11 182649](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f7c9b627-2e55-4528-a8f5-fdacced33f58)
+
+3. Lando starten
+`lando start`
+![Screenshot 2024-04-11 182818](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/487d2af4-9c9a-407f-a186-ae6ca6682f65)
+
+4. Drush installeren
+`lando composer require drush/drush`
+![Screenshot 2024-04-11 182914](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2c9700dd-efc1-4fe8-960a-178fbfeac824)
+
+5. Drupal installeren
+`lando drush site:install --db-url=mysql://drupal9:drupal9@database/drupal9 -y`
+![Screenshot 2024-04-11 182936](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/35915306-7102-4c57-bb9d-d69573a18804)
+
+6. Open de Url : http://localhost:53389
+
+7. Ga je naar de login pagina:
+Username: admin
+User password:mwriimKm5s
+![Screenshot 2024-04-12 092950](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/e509cb49-2635-464b-a7d2-bb9b25294cbf)
+
+# Composer
+• Composer is een dependency manager voor PHP (de programmeertaal waarin Drupal
+is geschreven), waarmee je de bibliotheken waarvan je project axankelijk is, kunt
+managen. In de context van Drupal, wordt Composer gebruikt om Drupal-kernen,
+modules, thema's en hun dependencies te beheren en bij te werken.
+
+# Drush
+• Drush is een scripAng-interface voor Drupal. Het biedt een reeks tools om
+veelvoorkomende administraAeve taken in Drupal te automaAseren, zoals het
+updaten van de database, het importeren/exporteren van configuraAebestanden, het
+beheren van gebruikers, en het uitvoeren van cron-taken. Bijvoorbeeld ‘drush cr’ om
+de cache te clearen.
+
+8. Add content
+
+![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
+ 
+9. Mijn CV
+![Screenshot 2024-04-11 190354](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ff93c803-7d69-4910-9947-6c14d5dd492c)
+![Screenshot 2024-04-11 190412](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c7dc6985-e2a0-4082-bd44-862285147fe8)
+![Screenshot 2024-04-11 190431](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/1e1c0a25-f301-4b61-bebe-faf2fdb0da38)
+
+
 
 
 
