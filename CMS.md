@@ -1,4 +1,5 @@
-#** Inleiding tot jouw gekozen CMS:**
+#Inleiding tot jouw gekozen CMS:
+
 Drupal is een krachtig open-source content management systeem (CMS) voor het beheren van webinhoud en digitale ervaringen. Het wordt vaak gekozen voor grote en complexe websites.
 
 Een belangrijk kenmerk van Drupal is de flexibiliteit en aanpasbaarheid. Dankzij de modulaire structuur kunnen gebruikers functies toevoegen, verwijderen en hun websites aanpassen aan hun behoeften.
