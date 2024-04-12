@@ -34,19 +34,25 @@
      Stack Overflow: U kunt vragen over Docker zoeken en stellen op online communityplatforms zoals Stack Overflow.
 
 **3. Basiscommando's:**
-> docker run: `docker run -it ubuntu`
-Wordt gebruikt om Docker-containers te starten. Bijvoorbeeld:
-`docker run ubuntu`
-> docker build
-Wordt gebruikt om Docker-images te bouwen. Bijvoorbeeld:
-`docker build -t myapp .`
-> docker ps:
-Geeft een lijst weer van actieve Docker-containers.
-Bijvoorbeeld:
-`docker ps`
-> docker images:
-Geeft een lijst weer van lokaal opgeslagen Docker-images. Bijvoorbeeld:
-`docker images`
+# Image Commando's:
+`docker images`: Geeft een lijst van beschikbare images.
+`docker pull [image_naam]`: Haalt een image op van het Docker Hub-register.
+`docker rmi [image_naam]`: Verwijdert een image van het lokale systeem.
+# Container Commando's:
+`docker ps`: Toont alle actieve containers.
+`docker ps -a`: Toont alle containers, zowel actieve als gestopte.
+`docker run [opties] [image_naam] [commando] [args]`: Start een nieuwe container.
+`docker start [container_id] of docker restart [container_id]`: Start of herstart een gestopte container.
+`docker stop [container_id]`: Stopt een draaiende container.
+`docker rm [container_id]`: Verwijdert een container.
+`docker exec [opties] [container_id] [commando] [args]`: Voert een commando uit in een draaiende container.
+
+Overige Commando's:
+
+`docker info`: Geeft informatie over het Docker-systeem.
+`docker version`: Geeft de versie van Docker weer.
+`docker network`: Beheert Docker-netwerkconfiguraties.
+`docker volume`: Beheert Docker-datavolumes.
 
 **4. Dockerfile:**
 Een Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. Bijvoorbeeld, de volgende Dockerfile bouwt een image met een eenvoudige Flask-webserver.
