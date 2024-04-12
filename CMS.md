@@ -1,4 +1,4 @@
-#Inleiding tot jouw gekozen CMS:
+Inleiding tot jouw gekozen CMS:
 
 Drupal is een krachtig open-source content management systeem (CMS) voor het beheren van webinhoud en digitale ervaringen. Het wordt vaak gekozen voor grote en complexe websites.
 
@@ -81,6 +81,13 @@ updaten van de database, het importeren/exporteren van configuraAebestanden, het
 beheren van gebruikers, en het uitvoeren van cron-taken. Bijvoorbeeld ‘drush cr’ om
 de cache te clearen.
 
+# Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+1. Officiële documentatie
+2. Forums en Gemeenschappen
+3. Docker-documentatie
+4. Online tutorials en blogs
+5. Sociale media, Youtube en Discord-kanalen
+
 8. Add content
 
 ![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
@@ -89,6 +96,7 @@ de cache te clearen.
 ![Screenshot 2024-04-11 190354](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ff93c803-7d69-4910-9947-6c14d5dd492c)
 ![Screenshot 2024-04-11 190412](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c7dc6985-e2a0-4082-bd44-862285147fe8)
 ![Screenshot 2024-04-11 190431](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/1e1c0a25-f301-4b61-bebe-faf2fdb0da38)
+
 
 
 
