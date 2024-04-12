@@ -47,7 +47,7 @@
 * `docker rm [container_id]`: Verwijdert een container.
 * `docker exec [opties] [container_id] [commando] [args]`: Voert een commando uit in een draaiende container.
 
-Overige Commando's:
+# Overige Commando's:
 
 * `docker info`: Geeft informatie over het Docker-systeem.
 * `docker version`: Geeft de versie van Docker weer.
