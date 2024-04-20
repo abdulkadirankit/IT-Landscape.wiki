@@ -21,11 +21,6 @@ In Powershell
 ![Screenshot 2024-04-21 001321](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/114da53c-2b0d-4746-8033-97fc7d97d314)
 ![Screenshot 2024-04-21 001333](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/095524bc-5d53-40bd-bb5e-a5b51acb0611)
 
-
-
-
-
-
 # Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 *  Officiële documentatie
 *  Forums en Gemeenschappen
@@ -33,15 +28,12 @@ In Powershell
 *  Online tutorials en blogs
 *  Sociale media, Youtube en Discord-kanalen
 
-
 8. Add content
-
 ![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
- 
+
 9. Mijn CV
-![Screenshot 2024-04-11 190354](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ff93c803-7d69-4910-9947-6c14d5dd492c)
-![Screenshot 2024-04-11 190412](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c7dc6985-e2a0-4082-bd44-862285147fe8)
-![Screenshot 2024-04-11 190431](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/1e1c0a25-f301-4b61-bebe-faf2fdb0da38)
+![Screenshot 2024-04-21 011722](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/aab50093-b780-4ffe-ac67-c29d66e8e938)
+![Screenshot 2024-04-21 012935](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
 
 
 
