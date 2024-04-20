@@ -15,7 +15,7 @@ In Powershell
 2. `docker run -d --name drupalcontainer -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest`
 
 ![Screenshot 2024-04-20 163729](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2695e3de-359a-4193-b515-90a5e5c4db65)
-# Ga naar de link : [url](http://localhost:8080/)
+# Ga naar de link : [localhost:8080](http://localhost:8080/)
 ![Screenshot 2024-04-20 163800](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c3b31902-f7c7-4a79-82ed-2e15e7fbb9c1)
 ![Screenshot 2024-04-20 164145](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/378798bf-2863-4734-ac29-e097a2086bb4)
 ![Screenshot 2024-04-20 164608](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/a7be17da-6bc9-4904-bebf-3bff2da73ddd)
