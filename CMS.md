@@ -32,7 +32,7 @@ In Powershell
 ![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
 
 9. Mijn CV
-![Screenshot 2024-04-21 011722](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/aab50093-b780-4ffe-ac67-c29d66e8e938)
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/81b2b2ed-ab47-440a-9909-a9308f400dba)
 ![Screenshot 2024-04-21 012935](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
 
 
