@@ -30,9 +30,14 @@ Veel populaire websites maken gebruik van Drupal. Dit omvat nieuwswebsites, e-co
 *  Sociale media, Youtube en Discord-kanalen
 
 **3.Mijn CV Pagina**
-Add content
+* Add content
 ![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
+* Edit Content
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2d563f2a-e266-4999-b216-563e95e92549)
+* Promote content to prompt page en apply to selected items
+![Screenshot 2024-04-21 034729](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3dacb259-8bc3-46cc-8245-82c3a7c0a189)
 
+* Mijn CV pagina
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/81b2b2ed-ab47-440a-9909-a9308f400dba)
 ![Screenshot 2024-04-21 012935](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
 
