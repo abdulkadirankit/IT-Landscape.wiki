@@ -1,4 +1,4 @@
-Inleiding tot jouw gekozen CMS:
+**1. Inleiding tot jouw gekozen CMS:**
 
 Drupal is een krachtig open-source content management systeem (CMS) voor het beheren van webinhoud en digitale ervaringen. Het wordt vaak gekozen voor grote en complexe websites.
 
@@ -10,7 +10,8 @@ De gemeenschap achter Drupal is groot en actief. Deze gemeenschap komt samen om 
 
 Veel populaire websites maken gebruik van Drupal. Dit omvat nieuwswebsites, e-commerce platforms, onderwijsinstellingen en overheidswebsites. Voorbeelden hiervan zijn The Economist, Tesla Motors, Harvard University en het Witte Huis. Deze websites kiezen waarschijnlijk voor Drupal vanwege de betrouwbaarheid, aanpasbaarheid en de omvangrijke gemeenschap.
 
-In Powershell
+**2. Opstart-instructies:**
+**In Powershell**
 1. `docker run -d --name mysqldatabase -e MYSQL_ROOT_PASSWORD=root mysql:latest`
 2. `docker run -d --name drupalcontainer -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest`
 
@@ -28,10 +29,10 @@ In Powershell
 *  Online tutorials en blogs
 *  Sociale media, Youtube en Discord-kanalen
 
-8. Add content
+**3.Mijn CV Pagina**
+Add content
 ![Screenshot 2024-04-12 094806](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
 
-9. Mijn CV
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/81b2b2ed-ab47-440a-9909-a9308f400dba)
 ![Screenshot 2024-04-21 012935](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
 
