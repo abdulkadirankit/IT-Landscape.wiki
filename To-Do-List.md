@@ -4,3 +4,4 @@
 **In Progress** : Deze kolom geeft de huidige fase van het project weer. Hier vindt u de werken waaraan gewerkt wordt.
 
 **Done**        : In deze kolom worden voltooide taken vermeld.
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6defa9a1-5bc8-4b34-9185-0b3066018eab)
