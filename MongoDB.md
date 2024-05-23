@@ -10,6 +10,8 @@ Om Mongo Database te installeren, open je eerst het Powershell-programma.
 ![3](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938)
 
 * Ga naar [localhost8082](http://localhost:8002/) en gebruikersnaam en wachtwoord invoeren.
+# user name: root
+# password : root
 ![4](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f)
 
 * Create Database
