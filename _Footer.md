@@ -1,4 +1,5 @@
 **1. Inleiding tot Docker:**
+
 **Wat is Docker?**
  Docker is een containerisatieplatform dat wordt gebruikt om softwareapplicaties snel te implementeren, te verpakken en uit te voeren. Docker-containers bieden een lichtgewicht en draagbare omgeving die alle noodzakelijke afhankelijkheden bevat om applicaties onafhankelijk uit te voeren. Docker wordt veel gebruikt om consistentie in ontwikkel-, test- en productieomgevingen te garanderen.
 
