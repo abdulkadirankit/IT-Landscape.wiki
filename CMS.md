@@ -96,8 +96,39 @@ Door deze stappen te volgen en de beschikbare bronnen te gebruiken, zou je Drupa
 ![Screenshot 2024-04-21 034729](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3dacb259-8bc3-46cc-8245-82c3a7c0a189)
 
 * Mijn CV pagina
-![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/81b2b2ed-ab47-440a-9909-a9308f400dba)
-![Screenshot 2024-04-21 012935](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
+### Jouw CV Pagina
+
+**Stappen om jouw CV pagina te maken:**
+
+1. **Inloggen op je Drupal site:**
+   Ga naar de URL waar je Drupal is geïnstalleerd (bijvoorbeeld [http://localhost:8080](http://localhost:8080)) en log in met je beheerdersaccount.
+
+2. **Inhoud toevoegen:**
+   Navigeer naar de inhoudssectie van je Drupal dashboard.
+   Klik op "Add content" om een nieuw artikel of pagina toe te voegen.
+
+   ![Add Content](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/297ded72-0305-49cd-8984-435fa699becb)
+
+3. **Inhoud bewerken:**
+   Selecteer het type inhoud dat je wilt toevoegen (bijvoorbeeld "Article" of "Basic page").
+   Vul de velden in met jouw CV informatie, zoals je naam, contactgegevens, opleiding, werkervaring, vaardigheden, enzovoort.
+
+   ![Edit Content](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2d563f2a-e266-4999-b216-563e95e92549)
+
+4. **Inhoud promoten naar voorpagina:**
+   Markeer je CV pagina als "Promote to front page" en "Sticky at top of lists" om ervoor te zorgen dat deze prominent wordt weergegeven op de voorpagina.
+
+   ![Promote Content](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3dacb259-8bc3-46cc-8245-82c3a7c0a189)
+
+5. **Inhoud opslaan en publiceren:**
+   Klik op "Save" om je wijzigingen op te slaan en de pagina te publiceren.
+
+6. **Controleer het eindresultaat:**
+   Ga naar de voorpagina van je Drupal site om de gepubliceerde CV pagina te bekijken en te controleren of alle informatie correct is weergegeven en de pagina er professioneel uitziet.
+
+   ![CV Page](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/81b2b2ed-ab47-440a-9909-a9308f400dba)
+
+   ![CV Page](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/31713c21-9685-4ddb-b478-be62b9a68189)
 
 
 
