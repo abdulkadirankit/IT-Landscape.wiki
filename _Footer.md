@@ -98,7 +98,11 @@ Als je Docker voor de eerste keer gebruikt, is het sterk aanbevolen om de tutori
 * `docker volume`: Beheert Docker-datavolumes.
 
 ## 4. Dockerfile
-Een Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. Bijvoorbeeld, de volgende Dockerfile bouwt een image met een eenvoudige Flask-webserver.
+Een Dockerfile is een configureerbaar tekstbestand dat instructies bevat om een Docker-image te maken. Het beschrijft stap voor stap hoe een image moet worden opgebouwd, van de basisimage tot aan de specifieke configuraties en toepassingen die moeten worden geïnstalleerd. Dockerfiles maken het eenvoudig om consistente ontwikkelomgevingen te creëren en te delen.
+<p align="center">
+  <img src="![fileImgCont](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/a83fa186-b2cf-4aee-8c83-15d0a37276df)" alt="instalatie docker" width="300" hight="200"/>
+</p>
+Door gebruik te maken van Dockerfiles kunnen ontwikkelaars geautomatiseerde en reproduceerbare builds maken, wat zorgt voor efficiëntie en betrouwbaarheid in het ontwikkel- en implementatieproces. Dit helpt om ervoor te zorgen dat de applicatie overal op dezelfde manier draait, ongeacht de onderliggende infrastructuur.
 
 ## 5. Docker Compose
 Docker Compose is een tool waarmee meerdere Docker-containers kunnen worden beheerd met behulp van een enkel configuratiebestand.
