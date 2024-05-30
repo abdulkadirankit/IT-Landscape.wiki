@@ -119,8 +119,6 @@ git clone <repository-url>
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8bf3335e-e0b9-4a2c-81ab-4772fa3cbf58" width="300"/>
 </p>
-![Screenshot 2024-05-30 174615](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8bf3335e-e0b9-4a2c-81ab-4772fa3cbf58)
-
 
 **Zodra je een Dockerfile hebt, kun je beginnen met het bouwen van images door het volgende commando te gebruiken:**
 `docker build -t mijn-image .
