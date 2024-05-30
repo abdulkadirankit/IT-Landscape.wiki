@@ -1,4 +1,15 @@
 MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot traditionele relationele databases worden gegevens opgeslagen in JSON-achtig BSON-formaat (Binary JSON). Dankzij deze structuur kunnen datamodellen flexibel en dynamisch zijn. MongoDB is ontworpen voor toepassingen die grote datasets en hoge verwerkingssnelheden vereisen.
+*** Positieve punten:**
+1. **Flexibiliteit:** MongoDB kan schema-agnostisch draaien, wat betekent dat u de datastructuur niet vooraf hoeft te bepalen. Dit is ideaal voor dynamische en veranderende datamodellen.
+2.** Hoge prestaties:** MongoDB biedt snelle lees- en schrijfbewerkingen door gegevens in het geheugen te bewaren.
+3. **Horizontale schaalbaarheid:** Met sharding-ondersteuning kunt u uw database horizontaal schalen en grote datasets beheren.
+4. Grote community en documentatie: MongoDB heeft een groot gebruikersbestand en gedetailleerde documentatie.
+* **Negatieve punten:**
+1. **Gegevensintegriteit:** de ACID-garantie (atomiciteit, consistentie, isolatie, duurzaamheid) is beperkt.
+2. **Uitdagingen bij het ontwerpen van schema's:** Hoewel een flexibel schema voordelig is, kunnen gegevensverwarring en prestatieproblemen ontstaan ​​als er geen goed schemaontwerp wordt gemaakt.
+3. **Beheer in grote datasets:** Beheer- en onderhoudsproblemen kunnen optreden bij het werken met zeer grote datasets.
+**Hulpbronnen om hulp te krijgen:**
+1.** Officiële documentatie:** De officiële documentatie van [MongoDB](https://www.mongodb.com/docs/) bevat gedetailleerde informatie en voorbeelden.
 
 Om Mongo Database te installeren, open je eerst het Powershell-programma.
 
