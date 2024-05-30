@@ -77,12 +77,13 @@ Platforms zoals YouTube bieden video-tutorials die je door het proces kunnen lei
 Door deze stappen te volgen en de beschikbare bronnen te gebruiken, zou je Drupal succesvol aan de slag moeten kunnen krijgen met Docker.
 
 
-![Screenshot 2024-04-20 163729](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2695e3de-359a-4193-b515-90a5e5c4db65)
-# Ga naar de link : [localhost:8080](http://localhost:8080/)
-![Screenshot 2024-04-20 163800](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c3b31902-f7c7-4a79-82ed-2e15e7fbb9c1)
-![Screenshot 2024-04-21 001100](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8fa708e1-a12f-4faa-8a53-4f17a61a9788)
-![Screenshot 2024-04-21 001321](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/114da53c-2b0d-4746-8033-97fc7d97d314)
-![Screenshot 2024-04-21 001333](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/095524bc-5d53-40bd-bb5e-a5b51acb0611)
+
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2695e3de-359a-4193-b515-90a5e5c4db65" width="500">
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c3b31902-f7c7-4a79-82ed-2e15e7fbb9c1" width="500">
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8fa708e1-a12f-4faa-8a53-4f17a61a9788" width="500">
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/114da53c-2b0d-4746-8033-97fc7d97d314" width="500">
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/095524bc-5d53-40bd-bb5e-a5b51acb0611" width="500">
+
 
 
 
