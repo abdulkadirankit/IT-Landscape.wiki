@@ -1,5 +1,5 @@
 MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot traditionele relationele databases worden gegevens opgeslagen in JSON-achtig BSON-formaat (Binary JSON). Dankzij deze structuur kunnen datamodellen flexibel en dynamisch zijn. MongoDB is ontworpen voor toepassingen die grote datasets en hoge verwerkingssnelheden vereisen.
-*** Positieve punten:**
+* ** Positieve punten:**
 1. **Flexibiliteit:** MongoDB kan schema-agnostisch draaien, wat betekent dat u de datastructuur niet vooraf hoeft te bepalen. Dit is ideaal voor dynamische en veranderende datamodellen.
 2.** Hoge prestaties:** MongoDB biedt snelle lees- en schrijfbewerkingen door gegevens in het geheugen te bewaren.
 3. **Horizontale schaalbaarheid:** Met sharding-ondersteuning kunt u uw database horizontaal schalen en grote datasets beheren.
