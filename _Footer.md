@@ -1,5 +1,5 @@
 ## 1. Inleiding tot Docker:
-<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ae1dcf0c-57ec-4edf-9a49-7f806222ffea" alt="Docker-Logo" width="200"/>
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ae1dcf0c-57ec-4edf-9a49-7f806222ffea" alt="Docker-Logo" width="100"/>
 
 
 # Wat is Docker?
