@@ -43,7 +43,7 @@ Maak een bestand genaamd "docker-compose.yml" en voeg de volgende inhoud toe:
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="600"/>
 </p>
-**5. Toegang tot Mongo Express**
+**5.Toegang tot Mongo Express**
 
 Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 
