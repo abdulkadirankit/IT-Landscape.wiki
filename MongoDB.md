@@ -8,8 +8,8 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 1. **Gegevensintegriteit:** de ACID-garantie (atomiciteit, consistentie, isolatie, duurzaamheid) is beperkt.
 2. **Uitdagingen bij het ontwerpen van schema's:** Hoewel een flexibel schema voordelig is, kunnen gegevensverwarring en prestatieproblemen ontstaan ​​als er geen goed schemaontwerp wordt gemaakt.
 3. **Beheer in grote datasets:** Beheer- en onderhoudsproblemen kunnen optreden bij het werken met zeer grote datasets.
-**Hulpbronnen om hulp te krijgen:**
 
+***Hulpbronnen om hulp te krijgen:**
 1.** Officiële documentatie:** De officiële documentatie van [MongoDB](https://www.mongodb.com/docs/) bevat gedetailleerde informatie en voorbeelden.
 
 Om Mongo Database te installeren, open je eerst het Powershell-programma.
