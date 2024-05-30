@@ -27,7 +27,7 @@ Docker is een open-source platform dat de ontwikkeling, verzending en uitvoering
 </p>
 
 ### Voor Windows:
-1. Ga naar de [Docker Desktop voor Windows](https://docs.docker.com/desktop/install/windows-install/) downloadpagina.
+1. Ga naar de [Docker Desktop](https://www.docker.com/products/docker-desktop/) downloadpagina.
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61" alt="instalatie docker" width="400"/>
 </p>
