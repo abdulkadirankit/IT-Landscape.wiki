@@ -49,7 +49,7 @@
      Stack Overflow: U kunt vragen over Docker zoeken en stellen op online communityplatforms zoals Stack Overflow.
   3. **Officiële Documentatie:** Bezoek de Docker Documentation voor uitgebreide installatiegidsen en probleemoplossing.
 
-**3. Basiscommando's:**
+# 3. Basiscommando's:
 # Image Commando's:
 * `docker images`: Geeft een lijst van beschikbare images.
 * `docker pull [image_naam]`: Haalt een image op van het Docker Hub-register.
