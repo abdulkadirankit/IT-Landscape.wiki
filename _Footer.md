@@ -129,7 +129,7 @@ git clone <repository-url>
 
 Welkom bij mijn wiki over Docker Images & Containers.
 
-### 4.Wat is een Docker Image?
+### 5.Wat is een Docker Image?
 
 Een Docker image is een gestandaardiseerd bestand dat nodig is om applicaties binnen een Docker container te draaien. Het fungeert als een blauwdruk voor het maken van Docker containers, met specifieke instructies over hoe de container moet worden samengesteld. Docker images bevatten alle essentiële componenten zoals applicatiecode, bibliotheken, hulpmiddelen, afhankelijkheden en andere benodigde bestanden.
 
@@ -153,4 +153,27 @@ Je kunt een Docker image op verschillende manieren maken, bijvoorbeeld met behul
 Een Docker image maken met een Dockerfile doe je met het volgende commando:
 ```sh
 docker build -t mijn-image .
+
+## Vanuit een Container:
+Een image maken van een bestaande container doe je met:
+`docker commit <container id> mijn-image`
+Controleer daarna of de image is gemaakt met:
+`docker images`
+## Een Docker Image pushen
+Om je image naar Docker Hub te pushen, gebruik je:
+`docker push mijngebruikersnaam/mijn-image`
+Het pushen van images maakt het mogelijk om ze te delen met anderen, samenwerking binnen een team te bevorderen en de implementatie van je applicatie te automatiseren. Dit is ook nuttig bij gegevensverlies of systeemfouten, omdat bijdragers eenvoudig toegang kunnen krijgen tot de images.
+
+## Een Docker Container draaien
+Na het bouwen van een image kun je een container draaien met:
+`docker run -d -p 8080:3000 mijn-image`
+
+**Als je naar http://localhost:8080 navigeert, stuur je een verzoek naar de Docker container die op poort 3000 draait.**
+
+
+
+
+
+
+
 
