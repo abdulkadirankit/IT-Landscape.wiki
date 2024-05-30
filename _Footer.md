@@ -113,7 +113,7 @@ De eenvoudigste manier is om een bestand zonder extensie aan te maken met de naa
 #### Downloaden:
 Om een Dockerfile of repository te klonen, moet je [git](https://gitforwindows.org/) geïnstalleerd hebben. Open daarna je terminal, ga naar de map waar je de repository wilt klonen, en gebruik het commando:
 ````sh
-`git clone <repository-url>`
+git clone <repository-url>
 
 # Voorbeelden van een Dockerfile
 **Als je een teksteditor of code-editor gebruikt om een Dockerfile te openen, zie je bijvoorbeeld het volgende:**
