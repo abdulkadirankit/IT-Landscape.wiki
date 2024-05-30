@@ -8,12 +8,6 @@
 * **Snellere ontwikkeling en inzet:** Snel opzetten, testen en implementeren.
 * **Schaalbaarheid:** Eenvoudig schalen om aan de vraag te voldoen.
 # Belangrijkste concepten van Docker
-* **Containers: **Geïsoleerde omgevingen voor applicaties en afhankelijkheden.
-* **Images:** Uitvoerbare pakketten met alles wat nodig is om software te draaien.
-* **Dockerfile:** Tekstbestand met instructies om een Docker-image te maken.
-* **Docker Hub:** Cloudgebaseerde service om Docker-images op te slaan en te delen.
-
-> Basisconcepten van Docker:
  Docker-containers zijn lichtgewicht en draagbare omgevingen die worden gebruikt om applicaties uit te voeren.
 * Images : Docker-images zijn pakketten die alle bestanden, bibliotheken en andere afhankelijkheden bevatten die nodig zijn om een applicatie uit te voeren. Een afbeelding wordt gebruikt om een of meer containers te starten.
 * Dockerfile: Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. In het dockerbestand wordt stap voor stap uitgelegd hoe een image moet worden geconfigureerd.
