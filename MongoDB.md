@@ -80,6 +80,7 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf1cba93-9de4-4311-a987-861b058477de" width="600"/>
 </p>
+
 3. Database Verwijderen via Mongo Express
 **Database Selecteren:**
 * Log in op Mongo Express zoals eerder beschreven.
@@ -88,6 +89,7 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 * Klik op "Drop Database" of "Delete Database" in de rechterbovenhoek van het scherm
 **Bevestiging:**
 Bevestig je actie in het pop-up venster om de database permanent te verwijderen.
+
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/15a7ec0a-00cf-4780-b92c-0368c9f66a7a" width="600"/>
 </p>
