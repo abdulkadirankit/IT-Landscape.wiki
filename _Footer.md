@@ -40,8 +40,9 @@ Als je Docker voor de eerste keer gebruikt, is het sterk aanbevolen om de tutori
 1. Open Docker Desktop.
 2. Als je Docker Desktop opent, zou je dit scherm moeten zien:
 <p align="center">
-  <img src="https://www.docker.com/sites/default/files/d8/2019-07/docker-desktop-windows.png" alt="Docker Desktop Screenshot" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/169570f1-9c41-403e-b351-28d03e34a50f" width="200"/>
 </p>
+
 3. Aan de linkerkant heb je een navigatiebalk waar je naar containers, images, volumes of builds kunt gaan.
 4. Typ het volgende commando in je terminal:
     ```sh
