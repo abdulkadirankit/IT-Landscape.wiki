@@ -27,21 +27,13 @@ Docker is een open-source platform dat de ontwikkeling, verzending en uitvoering
 </p>
 
 ### Voor Windows:
-Ga naar de [Docker Desktop](https://www.docker.com/products/docker-desktop/) downloadpagina.
 ### Installatie stappen:
-1. Maak een account aan als je er nog geen hebt.
-2. Download Docker Desktop voor je besturingssysteem.
-3. Volg de installatiehandleiding.
-4. Start Docker Desktop.
+1. Ga naar de [Docker Desktop](https://www.docker.com/products/docker-desktop/) downloadpagina.
+2. Maak een account aan als je er nog geen hebt.
+3. Download Docker Desktop voor je besturingssysteem.
+4. Volg de installatiehandleiding.
+5. Start Docker Desktop.
 
-Als je Windows 10 Home gebruikt, kun je een foutmelding tegenkomen:
-> docker desktop is unable to detect a hypervisor. Hardware assisted virtualization and data execution protection must be enabled in the bios.
-<p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61" alt="instalatie docker" width="400"/>
-</p>
-2. Download en voer de installer uit.
-3. Volg de installatie-instructies op het scherm.
-4. Start Docker Desktop na de installatie.
 ## Aan de slag met Docker - Tutorial
 Als je Docker voor de eerste keer gebruikt, is het sterk aanbevolen om de tutorial te volgen.
 
