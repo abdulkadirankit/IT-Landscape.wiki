@@ -19,22 +19,37 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 1. Maak een nieuwe directory aan
 
 `mkdir mongo-express-docker`
+
 `cd mongo-express-docker`
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="300"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="400"/>
 </p>
 
 2. Open de directory in Visual Studio Code
 `code .`
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="300"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="400"/>
 </p>
 
-* `docker compose up`
-![3](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938)
+3. Maak een Docker Compose bestand:
+Maak een bestand genaamd "docker-compose.yml" en voeg de volgende inhoud toe:
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="400"/>
+</p>
 
-* Ga naar [localhost8082](http://localhost:8002/) en gebruikersnaam en wachtwoord invoeren.
-![Screenshot 2024-05-23 141416](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733)
+4.  Start de Docker containers
+ `docker compose up`
+
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="400"/>
+</p>
+5. Toegang tot Mongo Express
+Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
+* Gebruikersnaam: root
+* Wachtwoord: root
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733" width="400"/>
+</p>
 
 
 * user name: root
