@@ -27,17 +27,36 @@ Docker is een open-source platform dat de ontwikkeling, verzending en uitvoering
 </p>
 
 ### Voor Windows:
-1. Ga naar de [Docker Desktop](https://www.docker.com/products/docker-desktop/) downloadpagina.
+Ga naar de [Docker Desktop](https://www.docker.com/products/docker-desktop/) downloadpagina.
+### Installatie stappen:
+1. Maak een account aan als je er nog geen hebt.
+2. Download Docker Desktop voor je besturingssysteem.
+3. Volg de installatiehandleiding.
+4. Start Docker Desktop.
+
+Als je Windows 10 Home gebruikt, kun je een foutmelding tegenkomen:
+> docker desktop is unable to detect a hypervisor. Hardware assisted virtualization and data execution protection must be enabled in the bios.
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61" alt="instalatie docker" width="400"/>
 </p>
 2. Download en voer de installer uit.
 3. Volg de installatie-instructies op het scherm.
 4. Start Docker Desktop na de installatie.
-<p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6cb56fa7-594f-4e90-80a6-1ed9925af459" alt="Screenshot 2024-05-30 143540" width="400"/>
-</p>
+## Aan de slag met Docker - Tutorial
+Als je Docker voor de eerste keer gebruikt, is het sterk aanbevolen om de tutorial te volgen.
 
+1. Open Docker Desktop.
+2. Als je Docker Desktop opent, zou je dit scherm moeten zien:
+<p align="center">
+  <img src="https://www.docker.com/sites/default/files/d8/2019-07/docker-desktop-windows.png" alt="Docker Desktop Screenshot" width="400"/>
+</p>
+3. Aan de linkerkant heb je een navigatiebalk waar je naar containers, images, volumes of builds kunt gaan.
+4. Typ het volgende commando in je terminal:
+    ```sh
+    docker run -dp 80:80 docker/getting-started
+    ```
+5. Open je browser en ga naar: [http://localhost/](http://localhost/)
+6. Volg de alle stappen
 ### Voor macOS:
 1. Ga naar de [Docker Desktop voor Mac](https://docs.docker.com/desktop/install/mac-install/) downloadpagina.
 <p align="center">
