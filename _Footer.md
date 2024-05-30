@@ -151,8 +151,8 @@ Je kunt een Docker image op verschillende manieren maken, bijvoorbeeld met behul
 
 #### Met een Dockerfile:
 Een Docker image maken met een Dockerfile doe je met het volgende commando:
-```sh
-docker build -t mijn-image .
+
+`docker build -t mijn-image .`
 
 ## Vanuit een Container:
 Een image maken van een bestaande container doe je met:
