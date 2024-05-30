@@ -7,7 +7,7 @@
 * **Efficiëntie:** Containers gebruiken minder bronnen dan virtuele machines.
 * **Snellere ontwikkeling en inzet:** Snel opzetten, testen en implementeren.
 * **Schaalbaarheid:** Eenvoudig schalen om aan de vraag te voldoen.
-**# Belangrijkste concepten van Docker**
+# Belangrijkste concepten van Docker
 * **Containers: **Geïsoleerde omgevingen voor applicaties en afhankelijkheden.
 * **Images:** Uitvoerbare pakketten met alles wat nodig is om software te draaien.
 * **Dockerfile:** Tekstbestand met instructies om een Docker-image te maken.
