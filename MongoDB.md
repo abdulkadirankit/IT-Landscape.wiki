@@ -14,14 +14,21 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 2. **Communityforums:** u kunt vragen stellen en antwoorden krijgen op community-gebaseerde sites zoals Stack Overflow en de eigen forums van MongoDB.
 3. **Online cursussen en trainingen:** Er zijn cursussen over MongoDB op platforms zoals Udemy en Coursera.
 
-==>Om Mongo Database te installeren, open je eerst het Powershell-programma.
+# Installatie en Configuratie van MongoDB met Docker Compose
 
-* `mkdir mongo-express-docker`
-![1](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f)
+1. Maak een nieuwe directory aan
 
-* ` cd .\mongo-express-docker`
-* `mongo-express-docker> code .`
-![2](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20)
+`mkdir mongo-express-docker`
+`cd mongo-express-docker`
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="300"/>
+</p>
+
+2. Open de directory in Visual Studio Code
+`code .`
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="300"/>
+</p>
 
 * `docker compose up`
 ![3](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938)
