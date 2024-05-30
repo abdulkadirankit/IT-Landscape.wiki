@@ -107,12 +107,12 @@ Door gebruik te maken van Dockerfiles kunnen ontwikkelaars geautomatiseerde en r
 
 Om een Dockerfile op je computer te gebruiken, kun je er zelf een maken, er een downloaden uit je repository, of er een kopiëren.
 
-### Zelf een maken:
+#### Zelf een maken:
 De eenvoudigste manier is om een bestand zonder extensie aan te maken met de naam `Dockerfile`. In dit bestand zet je de commando's die je wilt gebruiken.
 
-### Downloaden:
+#### Downloaden:
 Om een Dockerfile of repository te klonen, moet je [git](https://gitforwindows.org/) geïnstalleerd hebben. Open daarna je terminal, ga naar de map waar je de repository wilt klonen, en gebruik het commando:
-
+````sh
 `git clone <repository-url>`
 
 # Voorbeelden van een Dockerfile
