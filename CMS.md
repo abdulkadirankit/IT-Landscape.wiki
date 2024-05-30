@@ -77,12 +77,6 @@ Platforms zoals YouTube bieden video-tutorials die je door het proces kunnen lei
 Door deze stappen te volgen en de beschikbare bronnen te gebruiken, zou je Drupal succesvol aan de slag moeten kunnen krijgen met Docker.
 
 
-
-`docker run -d --name drupalcontainer -p 8080:80 --link mysqldatabase -e MYSQL_DATABASE=drupal -e MYSQL_USER=root -e MYSQL_PASSWORD=root drupal:latest`
-**In Powershell**
-1. `docker run -d --name mysqldatabase -e MYSQL_ROOT_PASSWORD=root mysql:latest`
-2. `docker run -d --name drupalcontainer -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest`
-
 ![Screenshot 2024-04-20 163729](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2695e3de-359a-4193-b515-90a5e5c4db65)
 # Ga naar de link : [localhost:8080](http://localhost:8080/)
 ![Screenshot 2024-04-20 163800](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c3b31902-f7c7-4a79-82ed-2e15e7fbb9c1)
@@ -90,12 +84,7 @@ Door deze stappen te volgen en de beschikbare bronnen te gebruiken, zou je Drupa
 ![Screenshot 2024-04-21 001321](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/114da53c-2b0d-4746-8033-97fc7d97d314)
 ![Screenshot 2024-04-21 001333](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/095524bc-5d53-40bd-bb5e-a5b51acb0611)
 
-# Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-*  Officiële documentatie
-*  Forums en Gemeenschappen
-*  Docker-documentatie
-*  Online tutorials en blogs
-*  Sociale media, Youtube en Discord-kanalen
+
 
 **3.Mijn CV Pagina**
 * Add content
