@@ -1,5 +1,6 @@
-**1. Inleiding tot Docker:**
-![Docker-Logo](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ae1dcf0c-57ec-4edf-9a49-7f806222ffea)
+## 1. Inleiding tot Docker:
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ae1dcf0c-57ec-4edf-9a49-7f806222ffea" alt="Docker-Logo" width="200"/>
+
 
 # Wat is Docker?
  Docker is een open-source platform dat de ontwikkeling, verzending en uitvoering van applicaties in containers mogelijk maakt. Containers zijn lichte, geïsoleerde omgevingen die alle benodigde componenten bevatten om een applicatie te laten draaien, zoals code, runtime, systeemtools en bibliotheken. Dit maakt het mogelijk om applicaties consistent en betrouwbaar uit te voeren, ongeacht de omgeving waarin ze worden ingezet.
