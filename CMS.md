@@ -1,14 +1,33 @@
 **1. Inleiding tot jouw gekozen CMS:**
 
-Drupal is een krachtig open-source content management systeem (CMS) voor het beheren van webinhoud en digitale ervaringen. Het wordt vaak gekozen voor grote en complexe websites.
+Wat is Drupal?
 
-Een belangrijk kenmerk van Drupal is de flexibiliteit en aanpasbaarheid. Dankzij de modulaire structuur kunnen gebruikers functies toevoegen, verwijderen en hun websites aanpassen aan hun behoeften.
+Drupal is een krachtig open-source content management systeem (CMS) dat speciaal is ontworpen voor het beheren van webinhoud en digitale ervaringen. Het wordt vaak gekozen voor grootschalige en complexe websites vanwege zijn robuuste functionaliteiten en flexibiliteit.
 
-Drupal is gebaseerd op PHP en biedt een reeks editors waarmee gebruikers inhoud kunnen bewerken en beheren. WYSIWYG (What You See Is What You Get) editors maken het vaak gemakkelijk voor gebruikers om inhoud te formatteren zonder kennis van codering.
+Belangrijkste Kenmerken:
 
-De gemeenschap achter Drupal is groot en actief. Deze gemeenschap komt samen om vragen van gebruikers te beantwoorden, nieuwe functies te ontwikkelen en bij te dragen aan de algehele ontwikkeling van het CMS.
+Flexibiliteit en Aanpasbaarheid: Drupal is bijzonder flexibel dankzij zijn modulaire structuur. Gebruikers kunnen eenvoudig functies toevoegen of verwijderen en hun websites aanpassen aan specifieke behoeften. Dit maakt Drupal geschikt voor een breed scala aan toepassingen, van eenvoudige blogs tot complexe bedrijfsportalen.
 
-Veel populaire websites maken gebruik van Drupal. Dit omvat nieuwswebsites, e-commerce platforms, onderwijsinstellingen en overheidswebsites. Voorbeelden hiervan zijn The Economist, Tesla Motors, Harvard University en het Witte Huis. Deze websites kiezen waarschijnlijk voor Drupal vanwege de betrouwbaarheid, aanpasbaarheid en de omvangrijke gemeenschap.
+Gebaseerd op PHP: Drupal is geschreven in PHP, een veelgebruikte programmeertaal voor webontwikkeling. Dit betekent dat het goed integreert met andere PHP-gebaseerde tools en frameworks.
+
+WYSIWYG Editors: Drupal biedt verschillende WYSIWYG (What You See Is What You Get) editors. Deze editors maken het eenvoudig voor gebruikers om inhoud te creëren en te bewerken zonder technische kennis van codering. Gebruikers kunnen tekst formatteren, afbeeldingen invoegen en lay-outs aanpassen met een visuele interface.
+
+Gemeenschap en Ondersteuning:
+
+Drupal heeft een grote en actieve gemeenschap. Deze gemeenschap bestaat uit ontwikkelaars, ontwerpers, vertalers en gebruikers die samenwerken om Drupal voortdurend te verbeteren. Ze beantwoorden vragen, ontwikkelen nieuwe functies en dragen bij aan de algemene groei van het CMS. Deze actieve betrokkenheid maakt het makkelijker om ondersteuning te vinden en oplossingen voor problemen te ontdekken.
+
+Populaire Websites die Drupal Gebruiken:
+
+Veel grote en bekende websites gebruiken Drupal vanwege de betrouwbaarheid en aanpasbaarheid. Enkele voorbeelden zijn:
+
+The Economist: Een internationaal nieuws- en zakenblad.
+Tesla Motors: De officiële website van de bekende autofabrikant.
+Harvard University: Een van de meest prestigieuze universiteiten ter wereld.
+Het Witte Huis: De officiële website van het presidentieel kantoor van de Verenigde Staten.
+Deze websites kiezen waarschijnlijk voor Drupal vanwege de krachtige functies, de mogelijkheid om grote hoeveelheden verkeer te verwerken en de ondersteuning van een actieve gemeenschap.
+
+Drupal's combinatie van flexibiliteit, schaalbaarheid en actieve ondersteuning maakt het een uitstekende keuze voor organisaties die op zoek zijn naar een robuuste en aanpasbare CMS-oplossing.
+
 
 **2. Opstart-instructies:**
 **In Powershell**
