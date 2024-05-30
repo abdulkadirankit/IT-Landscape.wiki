@@ -15,7 +15,7 @@
 * Dockerfile: Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen. In het dockerbestand wordt stap voor stap uitgelegd hoe een image moet worden geconfigureerd.
 * Docker Hub: Docker Hub is een cloudgebaseerde service voor het opslaan, ontdekken en delen van Docker-images. Docker Hub biedt een grote collectie afbeeldingen en stelt gebruikers in staat hun eigen afbeeldingen te delen.
 
-# Installatie-instructies
+## 2. Installatie-instructies
 # Docker Installeren
 <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/d6d6db53-5543-4662-b036-2969164a885a" alt="instalatie docker" width="200"/>
 
