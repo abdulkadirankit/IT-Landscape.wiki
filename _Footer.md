@@ -162,6 +162,7 @@ Controleer daarna of de image is gemaakt met:
 ## Een Docker Image pushen
 Om je image naar Docker Hub te pushen, gebruik je:
 `docker push mijngebruikersnaam/mijn-image`
+
 Het pushen van images maakt het mogelijk om ze te delen met anderen, samenwerking binnen een team te bevorderen en de implementatie van je applicatie te automatiseren. Dit is ook nuttig bij gegevensverlies of systeemfouten, omdat bijdragers eenvoudig toegang kunnen krijgen tot de images.
 
 ## Een Docker Container draaien
@@ -170,10 +171,15 @@ Na het bouwen van een image kun je een container draaien met:
 
 **Als je naar http://localhost:8080 navigeert, stuur je een verzoek naar de Docker container die op poort 3000 draait.**
 
+# 6. Wat is Docker Compose?
 
+Docker Compose is een hulpmiddel waarmee je meerdere Docker containers kunt definiëren en beheren als één enkele applicatie. Het maakt gebruik van een YAML-bestand om de services, netwerken en volumes te configureren die voor je applicatie nodig zijn. Met Docker Compose kun je eenvoudig meerdere containers tegelijkertijd starten, stoppen en beheren.
 
-
-
+## Belangrijkste kenmerken van Docker Compose:
+* **Services definiëren:** Je kunt alle benodigde services (zoals een webserver, database, cache, enz.) in één YAML-bestand definiëren.
+* **Netwerken en volumes:** Eenvoudige configuratie van netwerken en volumes voor communicatie tussen services en persistente opslag.
+* **Eenvoudig beheer:** Start en stop alle services met simpele commando's zonder elk commando afzonderlijk te geven.
+* **Consistentie:** Identieke configuratie van ontwikkel- en productieomgevingen voor betrouwbare en consistente uitvoering van je applicatie.
 
 
 
