@@ -180,6 +180,37 @@ Docker Compose is een hulpmiddel waarmee je meerdere Docker containers kunt defi
 * **Netwerken en volumes:** Eenvoudige configuratie van netwerken en volumes voor communicatie tussen services en persistente opslag.
 * **Eenvoudig beheer:** Start en stop alle services met simpele commando's zonder elk commando afzonderlijk te geven.
 * **Consistentie:** Identieke configuratie van ontwikkel- en productieomgevingen voor betrouwbare en consistente uitvoering van je applicatie.
+## YAML-bestand
+Een YAML-bestand (Yet Another Markup Language) wordt gebruikt om configuraties voor Docker Compose op een eenvoudige en leesbare manier te definiëren. In een Docker Compose YAML-bestand kun je de services, netwerken en volumes beschrijven die nodig zijn voor je applicatie.
 
+**Voorbeeld van een YAML-bestand:**
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/815e8b4e-9052-452a-8bc8-b60baefd9d4e)
 
+## Docker Compose Installeren
+**Installatie van de Docker Compose plugin**
+1. Installeer Docker Desktop:
+* Als je Docker Desktop nog niet hebt, installeer het eerst via [install Docker](https://www.docker.com/products/docker-desktop).
+Installeer de Compose plugin:
+
+2. Open een terminal en voer de volgende commando's uit om de Compose plugin te installeren:
+`sudo apt-get update`
+`sudo apt-get install docker-compose-plugin`
+
+3. Controleer de installatie:
+* Controleer of Docker Compose correct is geïnstalleerd door het volgende commando uit te voeren:
+`docker compose version`
+
+## Docker Compose Inrichten
+1. Definieer de services:
+* Definieer de verschillende services die je applicatie nodig heeft in het bestand docker-compose.yml.
+2. Controleer draaiende containers:
+* Controleer of er geen andere exemplaren van de containers draaien. Gebruik het commando docker ps om de containers te lijst en docker rm -f <container id> om ze te verwijderen.
+
+3. Start de applicatie:
+* Start de applicatie met het commando: `docker compose up`
+* Gebruik de optie -d om de applicatie op de achtergrond te laten draaien: `docker compose up -d`
+4. Bekijk de logs: 
+* Bekijk de logs om te zien wat er gebeurt met het commando: `docker compose logs -f`
+5. Open de applicatie:
+* Open je applicatie in de browser door naar http://localhost:<poortnummer> te gaan.
 
