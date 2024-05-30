@@ -59,7 +59,6 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 **6. Maak een database en collecties aan**
 
 1. Maak een nieuwe database aan.
-
 * Klik op "Add Database" of "Create Database".
 * Voer de naam van de nieuwe database in.
 * Klik op "Create".
