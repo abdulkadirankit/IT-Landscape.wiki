@@ -1,4 +1,5 @@
 MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot traditionele relationele databases worden gegevens opgeslagen in JSON-achtig BSON-formaat (Binary JSON). Dankzij deze structuur kunnen datamodellen flexibel en dynamisch zijn. MongoDB is ontworpen voor toepassingen die grote datasets en hoge verwerkingssnelheden vereisen.
+
 Om Mongo Database te installeren, open je eerst het Powershell-programma.
 
 * `mkdir mongo-express-docker`
