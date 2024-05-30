@@ -100,9 +100,7 @@ Als je Docker voor de eerste keer gebruikt, is het sterk aanbevolen om de tutori
 ## 4. Dockerfile
 Een Dockerfile is een configureerbaar tekstbestand dat instructies bevat om een Docker-image te maken. Het beschrijft stap voor stap hoe een image moet worden opgebouwd, van de basisimage tot aan de specifieke configuraties en toepassingen die moeten worden geïnstalleerd. Dockerfiles maken het eenvoudig om consistente ontwikkelomgevingen te creëren en te delen.
 <p align="center">
-  <img src="
-![fileImgCont](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3800e7d1-1a02-49ea-bab0-ddc732232599)
-" width="300"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3800e7d1-1a02-49ea-bab0-ddc732232599" width="300"/>
 </p>
 Door gebruik te maken van Dockerfiles kunnen ontwikkelaars geautomatiseerde en reproduceerbare builds maken, wat zorgt voor efficiëntie en betrouwbaarheid in het ontwikkel- en implementatieproces. Dit helpt om ervoor te zorgen dat de applicatie overal op dezelfde manier draait, ongeacht de onderliggende infrastructuur.
 
