@@ -29,6 +29,7 @@
 
  *   Voor macOS:
   1.	Ga naar de [Docker Desktop voor Mac](https://docs.docker.com/desktop/install/mac-install/) downloadpagina.
+
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf6a7bfc-6afe-4ed6-b76d-7c34daea24dd)
 
   2.	Download het .dmg bestand en open het.
