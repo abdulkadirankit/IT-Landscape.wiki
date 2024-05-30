@@ -125,8 +125,32 @@ git clone <repository-url>
 `docker build -t mijn-image .
 `
 
-## 5. Docker Compose
-Docker Compose is een tool waarmee meerdere Docker-containers kunnen worden beheerd met behulp van een enkel configuratiebestand.
-Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services:
-<p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ee84fee6-3e59-4b26-83d8-96c783bbbe2d
+## Docker Images & Containers
+
+Welkom bij mijn wiki over Docker Images & Containers.
+
+### 4.Wat is een Docker Image?
+
+Een Docker image is een gestandaardiseerd bestand dat nodig is om applicaties binnen een Docker container te draaien. Het fungeert als een blauwdruk voor het maken van Docker containers, met specifieke instructies over hoe de container moet worden samengesteld. Docker images bevatten alle essentiële componenten zoals applicatiecode, bibliotheken, hulpmiddelen, afhankelijkheden en andere benodigde bestanden.
+
+Docker images zijn opgebouwd uit meerdere lagen. Elke laag bouwt voort op de vorige laag, met toevoegingen of wijzigingen. Wanneer een container wordt gemaakt op basis van een image, wordt er een schrijfbare laag toegevoegd bovenop de bestaande lagen van de image, zodat de gebruiker wijzigingen kan aanbrengen.
+
+Kortom, een Docker image is een kant-en-klaar uitvoerbaar pakket dat alles bevat wat nodig is om een softwaretoepassing te draaien, en dient als de basis voor Docker containers.
+
+### Wat is een Docker Container?
+
+Een Docker container is een lichtgewicht, draagbare en zelfvoorzienende softwareomgeving die alle benodigde componenten bevat om een applicatie te draaien. Containers isoleren de applicatie en afhankelijkheden van het onderliggende systeem, waardoor ze consistent en reproduceerbaar zijn.
+
+Containers draaien als aparte processen op dezelfde machine en delen de kernel van het besturingssysteem met andere containers, terwijl ze tegelijkertijd geïsoleerd blijven in hun eigen gebruikersruimte. Dit zorgt ervoor dat meerdere containers naast elkaar kunnen draaien zonder elkaar te beïnvloeden.
+
+Met Docker containers kun je applicaties op een consistente manier verpakken, waardoor de implementatie en het draaien van applicaties voorspelbaar en betrouwbaar worden. Docker containers kunnen op zowel Linux- als Windows-hosts draaien, zolang de Docker runtime is geïnstalleerd.
+
+### Een Docker Image maken
+
+Je kunt een Docker image op verschillende manieren maken, bijvoorbeeld met behulp van een Dockerfile of vanuit een bestaande container.
+
+#### Met een Dockerfile:
+Een Docker image maken met een Dockerfile doe je met het volgende commando:
+```sh
+docker build -t mijn-image .
+
