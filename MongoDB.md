@@ -9,7 +9,7 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 2. **Uitdagingen bij het ontwerpen van schema's:** Hoewel een flexibel schema voordelig is, kunnen gegevensverwarring en prestatieproblemen ontstaan ​​als er geen goed schemaontwerp wordt gemaakt.
 3. **Beheer in grote datasets:** Beheer- en onderhoudsproblemen kunnen optreden bij het werken met zeer grote datasets.
 
-***Hulpbronnen om hulp te krijgen:**
+* **Hulpbronnen om hulp te krijgen:**
 1. **Officiële documentatie:** De officiële documentatie van [MongoDB](https://www.mongodb.com/docs/) bevat gedetailleerde informatie en voorbeelden.
 2. **Communityforums:** u kunt vragen stellen en antwoorden krijgen op community-gebaseerde sites zoals Stack Overflow en de eigen forums van MongoDB.
 3. **Online cursussen en trainingen:** Er zijn cursussen over MongoDB op platforms zoals Udemy en Coursera.
