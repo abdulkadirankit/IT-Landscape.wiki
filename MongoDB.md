@@ -14,7 +14,7 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 2. **Communityforums:** u kunt vragen stellen en antwoorden krijgen op community-gebaseerde sites zoals Stack Overflow en de eigen forums van MongoDB.
 3. **Online cursussen en trainingen:** Er zijn cursussen over MongoDB op platforms zoals Udemy en Coursera.
 
-Om Mongo Database te installeren, open je eerst het Powershell-programma.
+==>Om Mongo Database te installeren, open je eerst het Powershell-programma.
 
 * `mkdir mongo-express-docker`
 ![1](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f)
