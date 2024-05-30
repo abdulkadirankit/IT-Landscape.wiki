@@ -17,7 +17,7 @@
 **Docker Installeren**
 
 > 
-    # Voor Windows:
+# Voor Windows:
   1.	Ga naar de [Docker Desktop voor Windows](https://docs.docker.com/desktop/install/windows-install/) downloadpagina.
         
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61)
@@ -27,7 +27,7 @@
   4.    Start Docker Desktop na de installatie.
 ![Screenshot 2024-05-30 143540](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6cb56fa7-594f-4e90-80a6-1ed9925af459)
 
-    # Voor macOS:
+# Voor macOS:
   1.	Ga naar de [Docker Desktop voor Mac](https://docs.docker.com/desktop/install/mac-install/) downloadpagina.
 
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf6a7bfc-6afe-4ed6-b76d-7c34daea24dd)
@@ -36,7 +36,7 @@
   3.	Sleep het Docker icoon naar de Applications map.
   4.    Start Docker Desktop vanuit de Applications map.
 
-    # Voor Linux:
+# Voor Linux:
   1. Open een terminalvenster en voer de volgende commando's uit om Docker te installeren:
   2. sudo apt update
   3. sudo apt install docker.io
