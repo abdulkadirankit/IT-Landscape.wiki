@@ -4,6 +4,14 @@
  Docker is een open-source platform dat de ontwikkeling, verzending en uitvoering van applicaties in containers mogelijk maakt. Containers zijn lichte, geïsoleerde omgevingen die alle benodigde componenten bevatten om een applicatie te laten draaien, zoals code, runtime, systeemtools en bibliotheken. Dit maakt het mogelijk om applicaties consistent en betrouwbaar uit te voeren, ongeacht de omgeving waarin ze worden ingezet.
 # Waarom wordt Docker gebruikt?
 * **Consistentie:** Applicaties draaien hetzelfde op elke machine.
+* **Efficiëntie:** Containers gebruiken minder bronnen dan virtuele machines.
+* **Snellere ontwikkeling en inzet:** Snel opzetten, testen en implementeren.
+* **Schaalbaarheid:** Eenvoudig schalen om aan de vraag te voldoen.
+**# Belangrijkste concepten van Docker**
+* **Containers: **Geïsoleerde omgevingen voor applicaties en afhankelijkheden.
+* **Images:** Uitvoerbare pakketten met alles wat nodig is om software te draaien.
+* **Dockerfile:** Tekstbestand met instructies om een Docker-image te maken.
+* **Docker Hub:** Cloudgebaseerde service om Docker-images op te slaan en te delen.
 
 > Basisconcepten van Docker:
  Docker-containers zijn lichtgewicht en draagbare omgevingen die worden gebruikt om applicaties uit te voeren.
