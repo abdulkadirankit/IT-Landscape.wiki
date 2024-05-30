@@ -103,6 +103,43 @@ Een Dockerfile is een configureerbaar tekstbestand dat instructies bevat om een 
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3800e7d1-1a02-49ea-bab0-ddc732232599" width="300"/>
 </p>
 Door gebruik te maken van Dockerfiles kunnen ontwikkelaars geautomatiseerde en reproduceerbare builds maken, wat zorgt voor efficiëntie en betrouwbaarheid in het ontwikkel- en implementatieproces. Dit helpt om ervoor te zorgen dat de applicatie overal op dezelfde manier draait, ongeacht de onderliggende infrastructuur.
+## Hoe gebruik je een Dockerfile?
+
+Om een Dockerfile op je computer te gebruiken, kun je er zelf een maken, er een downloaden uit je repository, of er een kopiëren.
+
+### Zelf een maken:
+De eenvoudigste manier is om een bestand zonder extensie aan te maken met de naam `Dockerfile`. In dit bestand zet je de commando's die je wilt gebruiken.
+
+### Downloaden:
+Om een Dockerfile of repository te klonen, moet je [git](https://gitforwindows.org/) geïnstalleerd hebben. Open daarna je terminal, ga naar de map waar je de repository wilt klonen, en gebruik het commando:
+```sh
+git clone <repository-url>
+# Voorbeelden van een Dockerfile
+**Als je een teksteditor of code-editor gebruikt om een Dockerfile te openen, zie je bijvoorbeeld het volgende:**
+
+`FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+`
+
+`FROM node:carbon
+WORKDIR /app
+COPY . /app
+RUN npm install
+CMD ["npm", "start"]
+`
+`FROM node:14-alpine3.16
+WORKDIR /app
+COPY ..
+RUN npm install
+CMD ["npm", "start"]
+`
+**Zodra je een Dockerfile hebt, kun je beginnen met het bouwen van images door het volgende commando te gebruiken:**
+`docker build -t mijn-image .
+`
 
 ## 5. Docker Compose
 Docker Compose is een tool waarmee meerdere Docker-containers kunnen worden beheerd met behulp van een enkel configuratiebestand.
