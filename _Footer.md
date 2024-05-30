@@ -116,27 +116,10 @@ Om een Dockerfile of repository te klonen, moet je [git](https://gitforwindows.o
 git clone <repository-url>
 # Voorbeelden van een Dockerfile
 **Als je een teksteditor of code-editor gebruikt om een Dockerfile te openen, zie je bijvoorbeeld het volgende:**
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3ec45045-28eb-4f19-b0de-866693eb9c28" width="300"/>
+</p>
 
-`FROM node:18-alpine
-WORKDIR /app
-COPY . .
-RUN yarn install --production
-CMD ["node", "src/index.js"]
-EXPOSE 3000
-`
-
-`FROM node:carbon
-WORKDIR /app
-COPY . /app
-RUN npm install
-CMD ["npm", "start"]
-`
-`FROM node:14-alpine3.16
-WORKDIR /app
-COPY ..
-RUN npm install
-CMD ["npm", "start"]
-`
 **Zodra je een Dockerfile hebt, kun je beginnen met het bouwen van images door het volgende commando te gebruiken:**
 `docker build -t mijn-image .
 `
