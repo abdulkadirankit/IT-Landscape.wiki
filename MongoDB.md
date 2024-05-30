@@ -16,7 +16,7 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 
 # Installatie en Configuratie van MongoDB met Docker Compose
 
-1. Maak een nieuwe directory aan
+**1. Maak een nieuwe directory aan**
 
 `mkdir mongo-express-docker`
 
@@ -25,25 +25,25 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="600"/>
 </p>
 
-2. Open de directory in Visual Studio Code
+**2. Open de directory in Visual Studio Code**
 `code .`
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="600"/>
 </p>
 
-3. Maak een Docker Compose bestand:
+**3. Maak een Docker Compose bestand:**
 Maak een bestand genaamd "docker-compose.yml" en voeg de volgende inhoud toe:
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="600"/>
 </p>
 
-4.  Start de Docker containers
+**4.  Start de Docker containers**
  `docker compose up`
 
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="600"/>
 </p>
-5. Toegang tot Mongo Express
+**5. Toegang tot Mongo Express**
 Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 
 * Gebruikersnaam: root
@@ -56,7 +56,7 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f" width="600"/>
 </p>
 
-6. Maak een database en collecties aan
+**6. Maak een database en collecties aan**
 
 1. Maak een nieuwe database aan.
 
