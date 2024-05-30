@@ -117,8 +117,10 @@ git clone <repository-url>
 # Voorbeelden van een Dockerfile
 **Als je een teksteditor of code-editor gebruikt om een Dockerfile te openen, zie je bijvoorbeeld het volgende:**
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3ec45045-28eb-4f19-b0de-866693eb9c28" width="300"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8bf3335e-e0b9-4a2c-81ab-4772fa3cbf58" width="300"/>
 </p>
+![Screenshot 2024-05-30 174615](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/8bf3335e-e0b9-4a2c-81ab-4772fa3cbf58)
+
 
 **Zodra je een Dockerfile hebt, kun je beginnen met het bouwen van images door het volgende commando te gebruiken:**
 `docker build -t mijn-image .
