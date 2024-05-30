@@ -92,5 +92,4 @@ Een Dockerfile is een tekstbestand dat wordt gebruikt om Docker-images te bouwen
 Docker Compose is een tool waarmee meerdere Docker-containers kunnen worden beheerd met behulp van een enkel configuratiebestand.
 Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services:
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ee84fee6-3e59-4b26-83d8-96c783bbbe2d" alt="docker-compose example" width="400"/>
-</p>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ee84fee6-3e59-4b26-83d8-96c783bbbe2d
