@@ -17,7 +17,7 @@
 
 # Installatie-instructies
 **Docker Installeren**
-<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/d6d6db53-5543-4662-b036-2969164a885a" alt="instalatie docker" width="150"/>
+<img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/d6d6db53-5543-4662-b036-2969164a885a" alt="instalatie docker" width="200"/>
 
 > 
 # Voor Windows:
