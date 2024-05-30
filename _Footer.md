@@ -21,11 +21,11 @@
 
 > 
 # Voor Windows:
-  1.	Ga naar de [Docker Desktop voor Windows](https://docs.docker.com/desktop/install/windows-install/) downloadpagina.
+1. Ga naar de [Docker Desktop voor Windows](https://docs.docker.com/desktop/install/windows-install/) downloadpagina.
 <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61" alt="instalatie docker" width="400"/>
-  2.	Download en voer de installer uit.
-  3.	Volg de installatie-instructies op het scherm.
-  4.    Start Docker Desktop na de installatie.
+2. Download en voer de installer uit.
+3. Volg de installatie-instructies op het scherm.
+4. Start Docker Desktop na de installatie.
 ![Screenshot 2024-05-30 143540](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6cb56fa7-594f-4e90-80a6-1ed9925af459)
 
 # Voor macOS:
