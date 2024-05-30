@@ -22,26 +22,26 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 
 `cd mongo-express-docker`
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f" width="600"/>
 </p>
 
 2. Open de directory in Visual Studio Code
 `code .`
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="500"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="600"/>
 </p>
 
 3. Maak een Docker Compose bestand:
 Maak een bestand genaamd "docker-compose.yml" en voeg de volgende inhoud toe:
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="600"/>
 </p>
 
 4.  Start de Docker containers
  `docker compose up`
 
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c057bb0a-d93f-4f9c-84b1-b0d55b23e938" width="600"/>
 </p>
 5. Toegang tot Mongo Express
 Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
@@ -49,11 +49,11 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 * Gebruikersnaam: root
 * Wachtwoord: root
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733" width="500"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f" width="500"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f" width="600"/>
 </p>
 
 6. Maak een database en collecties aan
@@ -61,15 +61,22 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 1. Maak een nieuwe database aan.
 
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3bd8bab2-b9cf-4717-afe9-8e5ef10af97a" width="500"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3bd8bab2-b9cf-4717-afe9-8e5ef10af97a" width="600"/>
 </p>
 2. Maak nieuwe collecties aan binnen de database.
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c42a5d0a-fae1-4920-9ae0-e3fa2b884a81" width="500"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c42a5d0a-fae1-4920-9ae0-e3fa2b884a81" width="600"/>
 </p>
-![Screenshot 2024-04-21 022127](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf1cba93-9de4-4311-a987-861b058477de)
-![Screenshot 2024-04-21 022139](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/15a7ec0a-00cf-4780-b92c-0368c9f66a7a)
-![Screenshot 2024-04-21 022205](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/84b2aed7-0de6-47e1-aef6-fcaa461d82b2)
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf1cba93-9de4-4311-a987-861b058477de" width="600"/>
+</p>
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/15a7ec0a-00cf-4780-b92c-0368c9f66a7a" width="600"/>
+</p>
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/84b2aed7-0de6-47e1-aef6-fcaa461d82b2" width="600"/>
+</p>
+
 
 
 
