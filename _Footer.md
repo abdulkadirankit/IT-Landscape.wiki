@@ -19,13 +19,20 @@
 > 
  *   Voor Windows:
   1.	Ga naar de [Docker Desktop voor Windows](https://docs.docker.com/desktop/install/windows-install/) downloadpagina.
-  2.	Voer het gedownloade bestand uit om de installatiewizard te starten.
-  3.	Start na voltooiing de Docker Desktop-applicatie
+        
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/f404e5e7-6940-484a-ad9a-7f8fb1c13e61)
+  2.	Download en voer de installer uit.
+  3.	Volg de installatie-instructies op het scherm.
+  4.    Start Docker Desktop na de installatie.
+![Screenshot 2024-05-30 143540](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6cb56fa7-594f-4e90-80a6-1ed9925af459)
 
  *   Voor macOS:
-  1.	Download de Docker Desktop-applicatie hier.
-  2.	Dubbelklik op het gedownloade bestand om de installatie te starten.
-  3.	Start na voltooiing de Docker Desktop-applicatie.
+  1.	Ga naar de [Docker Desktop voor Mac](https://docs.docker.com/desktop/install/mac-install/) downloadpagina.
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf6a7bfc-6afe-4ed6-b76d-7c34daea24dd)
+
+  2.	Download het .dmg bestand en open het.
+  3.	Sleep het Docker icoon naar de Applications map.
+  4.    Start Docker Desktop vanuit de Applications map.
 
  *   Voor Linux:
   1. Open een terminalvenster en voer de volgende commando's uit om Docker te installeren:
@@ -34,10 +41,11 @@
   4. Controleer of Docker correct is geïnstalleerd door het volgende commando uit te voeren:
      `docker –version`
 > Hulp en Probleemoplossing:
-  1. Docker Community Forums: De Docker Community is een forum waar gebruikers vragen kunnen stellen en kunnen leren van de ervaringen van andere 
+  1. **Docker Community Forums:** De Docker Community is een forum waar gebruikers vragen kunnen stellen en kunnen leren van de ervaringen van andere 
      gebruikers.
-  2. Docker-documentatie: de officiële documentatie van Docker omvat basisconcepten en geavanceerde gebruiksscenario's, te beginnen met de installatie.
+  2. **Docker-documentatie:** de officiële documentatie van Docker omvat basisconcepten en geavanceerde gebruiksscenario's, te beginnen met de installatie.
      Stack Overflow: U kunt vragen over Docker zoeken en stellen op online communityplatforms zoals Stack Overflow.
+  3. **Officiële Documentatie:** Bezoek de Docker Documentation voor uitgebreide installatiegidsen en probleemoplossing.
 
 **3. Basiscommando's:**
 # Image Commando's:
