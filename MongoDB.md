@@ -83,6 +83,7 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 </p>
 
 3. Database Verwijderen via Mongo Express
+
 **Database Selecteren:**
 * Log in op Mongo Express zoals eerder beschreven.
 * Selecteer de database die je wilt verwijderen uit de lijst aan de linkerkant
