@@ -60,10 +60,19 @@ Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
 
 1. Maak een nieuwe database aan.
 
+* Klik op "Add Database" of "Create Database".
+* Voer de naam van de nieuwe database in.
+* Klik op "Create".
+
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3bd8bab2-b9cf-4717-afe9-8e5ef10af97a" width="600"/>
 </p>
 2. Maak nieuwe collecties aan binnen de database.
+* Selecteer de zojuist aangemaakte database in de zijbalk.
+* Klik op "Create Collection".
+* Voer de naam van de collectie in.
+* Klik op "Create".
+
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c42a5d0a-fae1-4920-9ae0-e3fa2b884a81" width="600"/>
 </p>
