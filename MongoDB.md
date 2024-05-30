@@ -88,6 +88,17 @@ Selecteer de database die je wilt verwijderen uit de lijst aan de linkerkant
 Klik op "Drop Database" of "Delete Database" in de rechterbovenhoek van het scherm
 **Bevestiging:**
 Bevestig je actie in het pop-up venster om de database permanent te verwijderen.
+Database Verwijderen via Mongo Express
+Database Selecteren
+Log in op Mongo Express zoals eerder beschreven.
+
+Selecteer de database die je wilt verwijderen uit de lijst aan de linkerkant.
+
+Database Verwijderen
+Klik op "Drop Database" of "Delete Database" in de rechterbovenhoek van het scherm.
+
+Bevestiging
+Bevestig je actie in het pop-up venster om de database permanent te verwijderen.
 
 <p align="center">
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/15a7ec0a-00cf-4780-b92c-0368c9f66a7a" width="600"/>
