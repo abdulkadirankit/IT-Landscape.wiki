@@ -28,7 +28,7 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 2. Open de directory in Visual Studio Code
 `code .`
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bd163210-1a00-46d9-8e49-08817a196b20" width="500"/>
 </p>
 
 3. Maak een Docker Compose bestand:
@@ -45,23 +45,28 @@ Maak een bestand genaamd "docker-compose.yml" en voeg de volgende inhoud toe:
 </p>
 5. Toegang tot Mongo Express
 Open je browser en ga naar localhost:8081. Log in met de volgende credentials:
+
 * Gebruikersnaam: root
 * Wachtwoord: root
 <p align="center">
-  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733" width="400"/>
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/be088b76-af92-47b9-85ef-a1ddeaf8e733" width="500"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f" width="500"/>
+</p>
 
-* user name: root
-* password : root
-![4](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ecfb54dd-f386-4b1e-9c7a-a09d7233c36f)
+6. Maak een database en collecties aan
 
-* Create Database
-![Screenshot 2024-04-21 021710](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3bd8bab2-b9cf-4717-afe9-8e5ef10af97a)
+1. Maak een nieuwe database aan.
 
-* Create Collections
-![Screenshot 2024-04-21 022044](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c42a5d0a-fae1-4920-9ae0-e3fa2b884a81)
-
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3bd8bab2-b9cf-4717-afe9-8e5ef10af97a" width="500"/>
+</p>
+2. Maak nieuwe collecties aan binnen de database.
+<p align="center">
+  <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/c42a5d0a-fae1-4920-9ae0-e3fa2b884a81" width="500"/>
+</p>
 ![Screenshot 2024-04-21 022127](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/bf1cba93-9de4-4311-a987-861b058477de)
 ![Screenshot 2024-04-21 022139](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/15a7ec0a-00cf-4780-b92c-0368c9f66a7a)
 ![Screenshot 2024-04-21 022205](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/84b2aed7-0de6-47e1-aef6-fcaa461d82b2)
