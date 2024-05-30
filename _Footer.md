@@ -18,7 +18,7 @@
 
 > 
  *   Voor Windows:
-  1.	Download de Docker Desktop-applicatie hier.
+  1.	Ga naar de  downloadpagina.
   2.	Voer het gedownloade bestand uit om de installatiewizard te starten.
   3.	Start na voltooiing de Docker Desktop-applicatie
 
