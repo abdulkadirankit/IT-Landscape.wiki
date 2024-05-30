@@ -59,13 +59,23 @@ Hier kun je beginnen met de installatie en configuratie van Drupal door de stapp
 
 ## Verwijzing naar bronnen waar je hulp kan vinden bij het opstartproces
 
-**Officiële Drupal Documentatie:** De officiële documentatie van Drupal biedt uitgebreide gidsen en referenties voor installatie, configuratie en gebruik: Drupal Documentation.
-**Drupal Forums en Gemeenschappen:** Drupal heeft actieve forums en gemeenschappen waar je vragen kunt stellen en antwoorden kunt vinden van andere gebruikers: Drupal Forums.
-**Docker Documentatie:** Voor specifieke problemen met Docker, biedt de officiële Docker documentatie gedetailleerde informatie en oplossingen: Docker Documentation.
-**Online Tutorials en Blogs:** Er zijn veel online tutorials en blogs beschikbaar die stap-voor-stap instructies bieden voor het opzetten van Drupal met Docker.
-**Sociale Media, YouTube en Discord-kanalen:** Platforms zoals YouTube bieden video-tutorials die je door het proces kunnen leiden. Ook zijn er Discord-kanalen en andere sociale mediaplatforms waar je terecht kunt voor hulp.
+**Officiële Drupal Documentatie:**  
+De officiële documentatie van Drupal biedt uitgebreide gidsen en referenties voor installatie, configuratie en gebruik: [Drupal Documentation](https://www.drupal.org/documentation).
+
+**Drupal Forums en Gemeenschappen:**  
+Drupal heeft actieve forums en gemeenschappen waar je vragen kunt stellen en antwoorden kunt vinden van andere gebruikers: [Drupal Forums](https://www.drupal.org/forum).
+
+**Docker Documentatie:**  
+Voor specifieke problemen met Docker, biedt de officiële Docker documentatie gedetailleerde informatie en oplossingen: [Docker Documentation](https://docs.docker.com/).
+
+**Online Tutorials en Blogs:**  
+Er zijn veel online tutorials en blogs beschikbaar die stap-voor-stap instructies bieden voor het opzetten van Drupal met Docker.
+
+**Sociale Media, YouTube en Discord-kanalen:**  
+Platforms zoals YouTube bieden video-tutorials die je door het proces kunnen leiden. Ook zijn er Discord-kanalen en andere sociale mediaplatforms waar je terecht kunt voor hulp.
 
 Door deze stappen te volgen en de beschikbare bronnen te gebruiken, zou je Drupal succesvol aan de slag moeten kunnen krijgen met Docker.
+
 
 
 `docker run -d --name drupalcontainer -p 8080:80 --link mysqldatabase -e MYSQL_DATABASE=drupal -e MYSQL_USER=root -e MYSQL_PASSWORD=root drupal:latest`
