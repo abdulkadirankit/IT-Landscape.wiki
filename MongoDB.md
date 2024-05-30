@@ -10,7 +10,7 @@ MongoDB is een documentgeoriënteerde NoSQL-database. In tegenstelling tot tradi
 3. **Beheer in grote datasets:** Beheer- en onderhoudsproblemen kunnen optreden bij het werken met zeer grote datasets.
 
 ***Hulpbronnen om hulp te krijgen:**
-1. ** Officiële documentatie:** De officiële documentatie van [MongoDB](https://www.mongodb.com/docs/) bevat gedetailleerde informatie en voorbeelden.
+1. **Officiële documentatie:** De officiële documentatie van [MongoDB](https://www.mongodb.com/docs/) bevat gedetailleerde informatie en voorbeelden.
 
 Om Mongo Database te installeren, open je eerst het Powershell-programma.
 
