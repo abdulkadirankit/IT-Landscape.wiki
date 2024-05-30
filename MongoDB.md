@@ -1,4 +1,6 @@
+Uitleg geven.
 Om Mongo Database te installeren, open je eerst het Powershell-programma.
+
 * `mkdir mongo-express-docker`
 ![1](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/0e062156-7630-4c8f-ad8e-e849e92fa89f)
 
