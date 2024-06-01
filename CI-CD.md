@@ -242,4 +242,5 @@ git push origin main
    - Klik op de specifieke workflow om de details te bekijken.
    - Controleer of de workflow succesvol is uitgevoerd en of de Docker-image succesvol is opgebouwd en naar de GitHub Container Registry is gepusht.
 
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/a8eb48ea-4925-43da-a428-d765dd56527b)
 
