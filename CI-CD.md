@@ -132,7 +132,48 @@ Maak binnen de `.github/workflows` directory een bestand genaamd `docker-image.y
 
 **Commando:**
 
-```bash
-touch .github/workflows/docker-image.yml
+```powershell
+New-Item -Path .github/workflows -Name "docker-image.yml" -ItemType "file"
+```
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/2645cfc9-27b5-49ba-aad9-1777019bebea)
+
+### 2. Workflow Bestanden Toevoegen
+
+#### Stap 2.1: docker-image.yml Bestand Bewerken
+
+Open het `docker-image.yml` bestand en voeg de volgende inhoud toe:
+
+```yaml
+name: Publish Docker image
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v1
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v1
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v2
+        with:
+          context: .
+          tags: ghcr.io/${{ github.repository }}/getting-started:latest
+          push: true
 ```
 
