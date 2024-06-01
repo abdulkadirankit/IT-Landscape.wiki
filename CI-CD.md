@@ -209,3 +209,13 @@ git push origin main
 ```
 ![Screenshot 2024-06-01 104137](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3661d22e-a865-49af-b102-8ba8fbdae16a)
 
+### 4. CI/CD Pipeline Verifiëren
+
+#### Stap 4.1: Naar de GitHub Actions Tab Gaan
+Ga naar uw GitHub repository.
+Klik op de `Actions` tab bovenaan uw repository pagina.
+
+#### Stap 4.2: Uw Workflow Controleren
+In de `Actions` tab, zult u uw aangemaakte workflow zien.
+Controleer of uw workflow werkt en of de Docker-image succesvol is opgebouwd en naar de GitHub Container Registry is gepusht.
+
