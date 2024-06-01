@@ -1,0 +1,47 @@
+### CI/CD Wat is het?
+CI/CD (Continuous Integration/Continuous Delivery/Continuous Deployment) is een toepassing die wordt gebruikt om softwareontwikkelingsprocessen te automatiseren en te versnellen. CI/CD heeft als doel de samenwerking tussen ontwikkelings- en operationele teams te verbeteren en het leveringsproces van software te optimaliseren. De belangrijkste componenten van CI/CD zijn:
+
+#### Continuous Integration (CI)
+**Doel:** Zorgt ervoor dat ontwikkelaars regelmatig kleine codewijzigingen doorvoeren en deze voortdurend integreren.
+
+**Toepassingen:** Elke codewijziging wordt automatisch getest en gebouwd wanneer deze wordt samengevoegd.
+
+**Voordelen:** Vroege detectie van fouten, minimalisatie van integratieproblemen, verbetering van de codekwaliteit.
+
+#### Continuous Delivery (CD)
+**Doel:** Bovenop CI-processen ervoor zorgen dat code altijd klaar is om in productie te worden genomen.
+
+**Toepassingen:** Na automatische test- en buildprocessen wordt de code met handmatige goedkeuring in productie genomen.
+
+**Voordelen:** Frequente en veilige releases, hoge kwaliteitsnormen, flexibele releasebeheer.
+
+#### Continuous Deployment (CD)
+**Doel:** Een stap verder dan Continuous Delivery, waarbij elke wijziging automatisch in productie wordt genomen.
+
+**Toepassingen:** Codewijzigingen worden na automatische test- en buildprocessen direct in productie genomen.
+
+**Voordelen:** De snelste feedbackcyclus, hoge betrouwbaarheid, volledige automatisering.
+
+### Gebruiksgebieden
+- **Webapplicaties:** Projecten die frequente updates en voortdurende integratie vereisen.
+- **Mobiele Applicaties:** Voor snelle releases en vroege foutdetectie.
+- **Microservices Architecturen:** Voor het onafhankelijk bijwerken en integreren van elke service.
+- **IoT-apparaten:** Apparaten die voortdurende software-updates vereisen.
+
+### Voordelen
+- **Snellere Ontwikkeling en Levering:** Codewijzigingen worden snel in productie genomen.
+- **Kwaliteitsverbetering:** Vroege detectie van fouten door automatische tests.
+- **Minder Risico:** Kleinere en frequentere updates verminderen het risico.
+- **Team Samenwerking:** Verbeterde samenwerking tussen ontwikkelaars en operationele teams.
+
+### Uitdagingen
+- **Complexiteit:** Het opzetten en beheren van CI/CD-processen kan complex zijn.
+- **Culturele Verandering:** Het kan tijd kosten voor teams om deze nieuwe manier van werken te omarmen.
+- **Kosten voor Hulpmiddelen en Infrastructuur:** De kosten van CI/CD-hulpmiddelen en infrastructuur kunnen hoog zijn.
+- **Aanpassingsvereisten:** Processen moeten mogelijk worden aangepast voor verschillende projecten en behoeften.
+
+### Hulp en Ondersteuning
+- **Documentatie en Handleidingen:** Officiële documentatie van hulpmiddelen en platforms (bijv. Docker en GitHub Actions).
+- **Gemeenschappen en Fora:** Stack Overflow, Reddit, GitHub-gemeenschappen.
+- **Trainingen en Cursussen:** CI/CD-trainingen op platforms zoals Udemy, Coursera.
+- **Professionele Ondersteuning:** Ondersteuningsdiensten aangeboden door de providers van CI/CD-hulpmiddelen.
