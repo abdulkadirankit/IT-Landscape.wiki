@@ -85,6 +85,25 @@ EXPOSE 3000
 ````
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/577c374c-671d-4724-808f-a0f9b0f770f6)
 
+## De Docker-image maken en uitvoeren
+
+### 1. Docker-image Maken
+
+Voer de volgende opdracht uit om de Docker-installatiekopie te maken:
+
+```bash
+docker build -t getting-started .
+```
+## 2. Docker-image Uitvoeren
+
+Gebruik de volgende opdracht om de Docker-installatiekopie uit te voeren:
+
+```bash
+docker run -dp 127.0.0.1:3000:3000 getting-started
+
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3067cb18-6803-468f-a89f-1b027e0c5bbd)
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/563e8845-1730-4f6e-b943-6122f835d6c8)
+Controleer of de app werkt door vanuit uw browser naar [http://localhost:3000](http://localhost:3000) te gaan.
 
 
 
