@@ -184,11 +184,28 @@ Deze inhoud creëert onze Docker-image en creëert een pijplijn die deze naar de
 #### Stap 3.1: docker-image.yml Bestanden Opslaan
 Sla het `docker-image.yml` bestand op in de `.github/workflows/` directory.
 
+## Allereerst moeten we een nieuwe repository op Github maken
+
+### Stap 1: Een nieuwe repository maken
+
+1. Log in op uw GitHub-account.
+2. Open de pagina Nieuwe repository
+![Screenshot 2024-06-01 101928](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/5ae8ea5b-3752-48cc-aa6f-645b07a6dac9)
+
+3. Voer een naam in voor de repository (bijvoorbeeld `CI-CD`).
+![Screenshot 2024-06-01 102717](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/40565c62-6291-4f26-b8f9-dd74eaefcfc7)
+
+4. Pas andere instellingen aan uw behoeften aan. Over het algemeen kunt u het op Openbaar laten staan.
+5. Klik op de knop `Repository maken`.
+
 #### Stap 3.2: Wijzigingen Committen en Pushen
+
 Open een terminal of opdrachtregel in uw projectdirectory en voer de volgende commando's uit om uw wijzigingen te committen en te pushen:
 
 ```bash
 git add .github/workflows/docker-image.yml
 git commit -m "Add GitHub Actions workflow for Docker image build and push"
+git remote set-url origin https://github.com/abdulkadirankit/CI-CD.git
 git push origin main
 ```
+
