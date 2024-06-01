@@ -142,6 +142,8 @@ New-Item -Path .github/workflows -Name "docker-image.yml" -ItemType "file"
 #### Stap 2.1: docker-image.yml Bestand Bewerken
 
 Open het `docker-image.yml` bestand en voeg de volgende inhoud toe:
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/dc317dfc-6c89-42ff-9a97-bf7e9bf76208)
+
 
 ```yaml
 name: Publish Docker image
@@ -176,4 +178,17 @@ jobs:
           tags: ghcr.io/${{ github.repository }}/getting-started:latest
           push: true
 ```
+Deze inhoud creëert onze Docker-image en creëert een pijplijn die deze naar de GitHub Container Registry pusht met behulp van GitHub Actions.
+### 3. Bestanden Opslaan en Committen
 
+#### Stap 3.1: docker-image.yml Bestanden Opslaan
+Sla het `docker-image.yml` bestand op in de `.github/workflows/` directory.
+
+#### Stap 3.2: Wijzigingen Committen en Pushen
+Open een terminal of opdrachtregel in uw projectdirectory en voer de volgende commando's uit om uw wijzigingen te committen en te pushen:
+
+```bash
+git add .github/workflows/docker-image.yml
+git commit -m "Add GitHub Actions workflow for Docker image build and push"
+git push origin main
+```
