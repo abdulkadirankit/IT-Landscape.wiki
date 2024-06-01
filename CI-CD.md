@@ -56,9 +56,9 @@ Als [Docker](https://docs.docker.com/engine/install/) niet is geïnstalleerd, in
 ### 2. Voorbeeld-Node.js-toepassing Klonen
 Maak een GitHub repository en kloon de voorbeeld-Node.js-toepassing:
 
-```bash
-git clone https://github.com/docker/getting-started-app.git
-cd getting-started-app
+
+`git clone https://github.com/docker/getting-started-app.git`
+`cd getting-started-app`
 
 ![Screenshot 2024-06-01 091525](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/205b668c-2abb-41ce-9922-4710f6a7943b)
 
