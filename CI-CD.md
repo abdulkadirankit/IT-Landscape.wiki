@@ -157,6 +157,11 @@ jobs:
   build-and-push:
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+      packages: write
+      actions: write
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
@@ -175,8 +180,9 @@ jobs:
         uses: docker/build-push-action@v2
         with:
           context: .
-          tags: ghcr.io/${{ github.repository }}/getting-started:latest
+          tags: ghcr.io/abdulkadirankit/ci-cd/getting-started:latest
           push: true
+
 ```
 Deze inhoud creëert onze Docker-image en creëert een pijplijn die deze naar de GitHub Container Registry pusht met behulp van GitHub Actions.
 ### 3. Bestanden Opslaan en Committen
