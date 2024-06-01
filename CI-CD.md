@@ -47,3 +47,16 @@ CI/CD (Continuous Integration/Continuous Delivery/Continuous Deployment) is een 
 - **Gemeenschappen en Fora:** Stack Overflow, Reddit, GitHub-gemeenschappen.
 - **Trainingen en Cursussen:** CI/CD-trainingen op platforms zoals Udemy, Coursera.
 - **Professionele Ondersteuning:** Ondersteuningsdiensten aangeboden door de providers van CI/CD-hulpmiddelen.
+
+# Een Docker-image maken:
+- **Als [Docker](https://docs.docker.com/engine/install/) niet is geïnstalleerd, installeer het dan
+- **Maak een GitHub repository en kloon de voorbeeld-Node.js-toepassing
+`git clone https://github.com/docker/getting-started-app.git`
+cd getting-started-app
+
+
+
+
+
+
+
