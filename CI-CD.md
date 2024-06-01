@@ -82,7 +82,7 @@ COPY . .
 RUN yarn install --production
 CMD ["node", "src/index.js"]
 EXPOSE 3000
-
+````
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/577c374c-671d-4724-808f-a0f9b0f770f6)
 
 
