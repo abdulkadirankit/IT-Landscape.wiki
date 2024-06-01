@@ -123,5 +123,16 @@ Deze directories zullen de GitHub Actions workflow bestanden bevatten.
 
 ```bash
 mkdir -p .github/workflows
+```
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/53662e73-2d13-4922-9dc0-202da36e0e0f)
 
+#### Stap 1.2: docker-image.yml Bestanden Aanmaken
+
+Maak binnen de `.github/workflows` directory een bestand genaamd `docker-image.yml`.
+
+**Commando:**
+
+```bash
+touch .github/workflows/docker-image.yml
+```
 
