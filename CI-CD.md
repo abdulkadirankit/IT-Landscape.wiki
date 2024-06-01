@@ -48,22 +48,33 @@ CI/CD (Continuous Integration/Continuous Delivery/Continuous Deployment) is een 
 - **Trainingen en Cursussen:** CI/CD-trainingen op platforms zoals Udemy, Coursera.
 - **Professionele Ondersteuning:** Ondersteuningsdiensten aangeboden door de providers van CI/CD-hulpmiddelen.
 
-# Een Docker-image maken:
-- **Als [Docker](https://docs.docker.com/engine/install/) niet is geïnstalleerd, installeer het dan
-- **Maak een GitHub repository en kloon de voorbeeld-Node.js-toepassing
-`git clone https://github.com/docker/getting-started-app.git`
-`cd getting-started-app`
+## Een Docker-image maken
+
+### 1. Docker Installeren
+Als [Docker](https://docs.docker.com/engine/install/) niet is geïnstalleerd, installeer het dan.
+
+### 2. Voorbeeld-Node.js-toepassing Klonen
+Maak een GitHub repository en kloon de voorbeeld-Node.js-toepassing:
+
+```bash
+git clone https://github.com/docker/getting-started-app.git
+cd getting-started-app
 
 ![Screenshot 2024-06-01 091525](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/205b668c-2abb-41ce-9922-4710f6a7943b)
 
-* Dockerbestand maken:
-Voor Windows (PowerShell):
-`New-Item -Path . -Name "Dockerfile" -ItemType "file" `
-![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/24a9b425-3aa3-472a-a0af-2d0765f7ea60)
-Dockerfile-inhoud toevoegen:
-Vervolgens openen we de Kladblok-pagina en voegen de volgende code toe en slaan deze op ((Ctrl + S))
+### 3. Dockerbestand Maken
+#### Voor Windows (PowerShell)
+Gebruik het volgende commando om een nieuw Dockerbestand te maken:
 
-`# syntax=docker/dockerfile:1
+```powershell
+New-Item -Path . -Name "Dockerfile" -ItemType "file"
+
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/24a9b425-3aa3-472a-a0af-2d0765f7ea60)
+### 4. Dockerfile-inhoud Toevoegen
+Vervolgens openen we de Kladblok-pagina en voegen de volgende code toe en slaan deze op (Ctrl + S):
+
+```Dockerfile
+# syntax=docker/dockerfile:1
 
 FROM node:18-alpine
 WORKDIR /app
@@ -71,7 +82,9 @@ COPY . .
 RUN yarn install --production
 CMD ["node", "src/index.js"]
 EXPOSE 3000
-`
+
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/577c374c-671d-4724-808f-a0f9b0f770f6)
+
 
 
 
