@@ -1,4 +1,6 @@
 ### CI/CD Wat is het?
+![CI-CD](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/ebff2be5-14f0-4a30-8d9c-b651274f8704)
+
 CI/CD (Continuous Integration/Continuous Delivery/Continuous Deployment) is een toepassing die wordt gebruikt om softwareontwikkelingsprocessen te automatiseren en te versnellen. CI/CD heeft als doel de samenwerking tussen ontwikkelings- en operationele teams te verbeteren en het leveringsproces van software te optimaliseren. De belangrijkste componenten van CI/CD zijn:
 
 #### Continuous Integration (CI)
