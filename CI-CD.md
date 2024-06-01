@@ -199,13 +199,13 @@ Sla het `docker-image.yml` bestand op in de `.github/workflows/` directory.
 5. Klik op de knop `Repository maken`.
 
 #### Stap 3.2: Wijzigingen Committen en Pushen
-
 Open een terminal of opdrachtregel in uw projectdirectory en voer de volgende commando's uit om uw wijzigingen te committen en te pushen:
 
 ```bash
-git add .github/workflows/docker-image.yml
-git commit -m "Add GitHub Actions workflow for Docker image build and push"
 git remote set-url origin https://github.com/abdulkadirankit/CI-CD.git
+git add .github/workflows/docker-image.yml Dockerfile
+git commit -m "Add Dockerfile and GitHub Actions workflow for Docker image build and push"
 git push origin main
 ```
+![Screenshot 2024-06-01 104137](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/3661d22e-a865-49af-b102-8ba8fbdae16a)
 
