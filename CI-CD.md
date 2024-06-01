@@ -66,10 +66,10 @@ Maak een GitHub repository en kloon de voorbeeld-Node.js-toepassing:
 #### Voor Windows (PowerShell)
 Gebruik het volgende commando om een nieuw Dockerbestand te maken:
 
-```powershell
-New-Item -Path . -Name "Dockerfile" -ItemType "file"
+`New-Item -Path . -Name "Dockerfile" -ItemType "file"`
 
 ![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/24a9b425-3aa3-472a-a0af-2d0765f7ea60)
+
 ### 4. Dockerfile-inhoud Toevoegen
 Vervolgens openen we de Kladblok-pagina en voegen de volgende code toe en slaan deze op (Ctrl + S):
 
