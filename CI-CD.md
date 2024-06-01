@@ -108,5 +108,20 @@ docker run -dp 127.0.0.1:3000:3000 getting-started
 
 Controleer of de app werkt door vanuit uw browser naar [http://localhost:3000](http://localhost:3000) te gaan.
 
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/7288b39f-795f-4e66-86db-440788127e7c)
+
+## GitHub Actions Gebruikend een CI/CD Pipeline Opzetten
+
+### 1. GitHub Actions Workflow Bestanden Aanmaken
+
+#### Stap 1.1: .github/workflows Directory Aanmaken
+
+Maak een `.github` directory in de hoofdmap van uw project. Maak binnen deze directory een subdirectory genaamd `workflows`.
+Deze directories zullen de GitHub Actions workflow bestanden bevatten.
+
+**Commando:**
+
+```bash
+mkdir -p .github/workflows
 
 
