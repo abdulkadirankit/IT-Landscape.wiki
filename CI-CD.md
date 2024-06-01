@@ -212,10 +212,28 @@ git push origin main
 ### 4. CI/CD Pipeline Verifiëren
 
 #### Stap 4.1: Naar de GitHub Actions Tab Gaan
-Ga naar uw GitHub repository.
-Klik op de `Actions` tab bovenaan uw repository pagina.
+
+1. **Ga naar uw GitHub repository:**
+   - Log in op uw GitHub-account.
+   - Klik op uw profielfoto rechtsboven en selecteer "Your repositories".
+![Screenshot 2024-06-01 104836](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/d1abf659-ea02-40a6-87a9-0352b75f5008)
+![Screenshot 2024-06-01 105012](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/4feb5c74-9dbf-4e29-b97a-01bc10dd7ae2)
+
+   - Selecteer de repository genaamd `CI-CD`.
+
+2. **Klik op de Actions tab bovenaan uw repository pagina:**
+   - In de repository pagina, klik op de `Actions` tab bovenaan de pagina.
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/1d3dd28e-84e3-4418-8693-3ab983adbdeb)
+
 
 #### Stap 4.2: Uw Workflow Controleren
-In de `Actions` tab, zult u uw aangemaakte workflow zien.
-Controleer of uw workflow werkt en of de Docker-image succesvol is opgebouwd en naar de GitHub Container Registry is gepusht.
+
+1. **Workflow Listesini Görüntüleme:**
+   - In de `Actions` tab, zult u een lijst van alle workflows zien die in uw repository zijn gedefinieerd.
+   - Zoek de workflow die is geactiveerd door uw laatste commit.
+
+2. **Workflow'un Detaylarını Kontrol Etme:**
+   - Klik op de specifieke workflow om de details te bekijken.
+   - Controleer of de workflow succesvol is uitgevoerd en of de Docker-image succesvol is opgebouwd en naar de GitHub Container Registry is gepusht.
+
 
