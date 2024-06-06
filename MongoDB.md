@@ -102,7 +102,7 @@ Bevestig je actie in het pop-up venster om de database permanent te verwijderen.
   <img src="https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/84b2aed7-0de6-47e1-aef6-fcaa461d82b2" width="600"/>
 </p>
 
-7. Database Back-up Maken
+## 7. Database Back-up Maken
 
 Volg de onderstaande stappen om een back-up van je MongoDB database te maken:
 
@@ -118,15 +118,15 @@ Kopieer het back-up bestand van de container naar je lokale machine:
 
 `docker cp mongodb:/backup/IT_Landscape "C:/Users/ankit/UCLL/2. Semester/IT Landscape/Opdracht/IT-Landscape/database_backup" `
 
-8. Back-up Bestand Toevoegen aan GitHub Repository
+## 8. Back-up Bestand Toevoegen aan GitHub Repository
 
 Gebruik de onderstaande Git-commando's om het back-up bestand aan je repository toe te voegen en te pushen:
-`cd "C:/Users/ankit/UCLL/2. Semester/IT Landscape/Opdracht/IT-Landscape"
-git add .env database_backup db.js server.js
-git commit -m "Add MongoDB database backup and other untracked files"
-git push origin main`
+`cd "C:/Users/ankit/UCLL/2. Semester/IT Landscape/Opdracht/IT-Landscape"` ,
+`git add .env database_backup db.js server.js`
+**git commit -m "Add MongoDB database backup and other untracked files"**
+`git push origin main`
 
-9. Database Herstellen
+## 9. Database Herstellen
 
 Volg de onderstaande stappen om je MongoDB database te herstellen:
 
