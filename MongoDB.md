@@ -122,8 +122,8 @@ Kopieer het back-up bestand van de container naar je lokale machine:
 
 Gebruik de onderstaande Git-commando's om het back-up bestand aan je repository toe te voegen en te pushen:
 `cd "C:/Users/ankit/UCLL/2. Semester/IT Landscape/Opdracht/IT-Landscape"` ,
-`git add .env database_backup db.js server.js`
-**git commit -m "Add MongoDB database backup and other untracked files"**
+`git add .env database_backup db.js server.js`,
+`git commit -m "Add MongoDB database backup and other untracked files"`, 
 `git push origin main`
 
 ## 9. Database Herstellen
