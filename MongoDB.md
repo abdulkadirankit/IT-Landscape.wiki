@@ -148,3 +148,4 @@ Gebruik het mongorestore commando om het back-up bestand te importeren:
 
 `mongorestore /backup/IT_Landscape`
 
+![image](https://github.com/abdulkadirankit/IT-Landscape/assets/78101484/6f677aff-743d-4f08-a360-37e195046ed7)
